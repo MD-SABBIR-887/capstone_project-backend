@@ -1,0 +1,642 @@
+[
+  {
+    "model": "locations.district",
+    "pk": 1,
+    "fields": {
+      "division": 1,
+      "name": "Dhaka",
+      "bn_name": "ঢাকা",
+      "slug": "dhaka"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 2,
+    "fields": {
+      "division": 1,
+      "name": "Faridpur",
+      "bn_name": "ফরিদপুর",
+      "slug": "faridpur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 3,
+    "fields": {
+      "division": 1,
+      "name": "Gazipur",
+      "bn_name": "গাজীপুর",
+      "slug": "gazipur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 4,
+    "fields": {
+      "division": 1,
+      "name": "Gopalganj",
+      "bn_name": "গোপালগঞ্জ",
+      "slug": "gopalganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 5,
+    "fields": {
+      "division": 1,
+      "name": "Kishoreganj",
+      "bn_name": "কিশোরগঞ্জ",
+      "slug": "kishoreganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 6,
+    "fields": {
+      "division": 1,
+      "name": "Madaripur",
+      "bn_name": "মাদারীপুর",
+      "slug": "madaripur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 7,
+    "fields": {
+      "division": 1,
+      "name": "Manikganj",
+      "bn_name": "মানিকগঞ্জ",
+      "slug": "manikganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 8,
+    "fields": {
+      "division": 1,
+      "name": "Munshiganj",
+      "bn_name": "মুন্সিগঞ্জ",
+      "slug": "munshiganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 9,
+    "fields": {
+      "division": 1,
+      "name": "Narayanganj",
+      "bn_name": "নারায়ণগঞ্জ",
+      "slug": "narayanganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 10,
+    "fields": {
+      "division": 1,
+      "name": "Narsingdi",
+      "bn_name": "নরসিংদী",
+      "slug": "narsingdi"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 11,
+    "fields": {
+      "division": 1,
+      "name": "Rajbari",
+      "bn_name": "রাজবাড়ী",
+      "slug": "rajbari"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 12,
+    "fields": {
+      "division": 1,
+      "name": "Shariatpur",
+      "bn_name": "শরীয়তপুর",
+      "slug": "shariatpur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 13,
+    "fields": {
+      "division": 1,
+      "name": "Tangail",
+      "bn_name": "টাঙ্গাইল",
+      "slug": "tangail"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 14,
+    "fields": {
+      "division": 2,
+      "name": "Bandarban",
+      "bn_name": "বান্দরবান",
+      "slug": "bandarban"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 15,
+    "fields": {
+      "division": 2,
+      "name": "Brahmanbaria",
+      "bn_name": "ব্রাহ্মণবাড়িয়া",
+      "slug": "brahmanbaria"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 16,
+    "fields": {
+      "division": 2,
+      "name": "Chandpur",
+      "bn_name": "চাঁদপুর",
+      "slug": "chandpur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 17,
+    "fields": {
+      "division": 2,
+      "name": "Chattogram",
+      "bn_name": "চট্টগ্রাম",
+      "slug": "chattogram"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 18,
+    "fields": {
+      "division": 2,
+      "name": "Cox's Bazar",
+      "bn_name": "কক্সবাজার",
+      "slug": "cox-s-bazar"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 19,
+    "fields": {
+      "division": 2,
+      "name": "Cumilla",
+      "bn_name": "কুমিল্লা",
+      "slug": "cumilla"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 20,
+    "fields": {
+      "division": 2,
+      "name": "Feni",
+      "bn_name": "ফেনী",
+      "slug": "feni"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 21,
+    "fields": {
+      "division": 2,
+      "name": "Khagrachhari",
+      "bn_name": "খাগড়াছড়ি",
+      "slug": "khagrachhari"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 22,
+    "fields": {
+      "division": 2,
+      "name": "Lakshmipur",
+      "bn_name": "লক্ষ্মীপুর",
+      "slug": "lakshmipur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 23,
+    "fields": {
+      "division": 2,
+      "name": "Noakhali",
+      "bn_name": "নোয়াখালী",
+      "slug": "noakhali"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 24,
+    "fields": {
+      "division": 2,
+      "name": "Rangamati",
+      "bn_name": "রাঙ্গামাটি",
+      "slug": "rangamati"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 25,
+    "fields": {
+      "division": 3,
+      "name": "Bogura",
+      "bn_name": "বগুড়া",
+      "slug": "bogura"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 26,
+    "fields": {
+      "division": 3,
+      "name": "Chapainawabganj",
+      "bn_name": "চাঁপাইনবাবগঞ্জ",
+      "slug": "chapainawabganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 27,
+    "fields": {
+      "division": 3,
+      "name": "Joypurhat",
+      "bn_name": "জয়পুরহাট",
+      "slug": "joypurhat"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 28,
+    "fields": {
+      "division": 3,
+      "name": "Naogaon",
+      "bn_name": "নওগাঁ",
+      "slug": "naogaon"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 29,
+    "fields": {
+      "division": 3,
+      "name": "Natore",
+      "bn_name": "নাটোর",
+      "slug": "natore"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 30,
+    "fields": {
+      "division": 3,
+      "name": "Pabna",
+      "bn_name": "পাবনা",
+      "slug": "pabna"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 31,
+    "fields": {
+      "division": 3,
+      "name": "Rajshahi",
+      "bn_name": "রাজশাহী",
+      "slug": "rajshahi"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 32,
+    "fields": {
+      "division": 3,
+      "name": "Sirajganj",
+      "bn_name": "সিরাজগঞ্জ",
+      "slug": "sirajganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 33,
+    "fields": {
+      "division": 4,
+      "name": "Bagerhat",
+      "bn_name": "বাগেরহাট",
+      "slug": "bagerhat"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 34,
+    "fields": {
+      "division": 4,
+      "name": "Chuadanga",
+      "bn_name": "চুয়াডাঙ্গা",
+      "slug": "chuadanga"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 35,
+    "fields": {
+      "division": 4,
+      "name": "Jashore",
+      "bn_name": "যশোর",
+      "slug": "jashore"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 36,
+    "fields": {
+      "division": 4,
+      "name": "Jhenaidah",
+      "bn_name": "ঝিনাইদহ",
+      "slug": "jhenaidah"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 37,
+    "fields": {
+      "division": 4,
+      "name": "Khulna",
+      "bn_name": "খুলনা",
+      "slug": "khulna"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 38,
+    "fields": {
+      "division": 4,
+      "name": "Kushtia",
+      "bn_name": "কুষ্টিয়া",
+      "slug": "kushtia"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 39,
+    "fields": {
+      "division": 4,
+      "name": "Magura",
+      "bn_name": "মাগুরা",
+      "slug": "magura"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 40,
+    "fields": {
+      "division": 4,
+      "name": "Meherpur",
+      "bn_name": "মেহেরপুর",
+      "slug": "meherpur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 41,
+    "fields": {
+      "division": 4,
+      "name": "Narail",
+      "bn_name": "নড়াইল",
+      "slug": "narail"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 42,
+    "fields": {
+      "division": 4,
+      "name": "Satkhira",
+      "bn_name": "সাতক্ষীরা",
+      "slug": "satkhira"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 43,
+    "fields": {
+      "division": 5,
+      "name": "Barguna",
+      "bn_name": "বরগুনা",
+      "slug": "barguna"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 44,
+    "fields": {
+      "division": 5,
+      "name": "Barishal",
+      "bn_name": "বরিশাল",
+      "slug": "barishal"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 45,
+    "fields": {
+      "division": 5,
+      "name": "Bhola",
+      "bn_name": "ভোলা",
+      "slug": "bhola"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 46,
+    "fields": {
+      "division": 5,
+      "name": "Jhalokati",
+      "bn_name": "ঝালকাঠি",
+      "slug": "jhalokati"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 47,
+    "fields": {
+      "division": 5,
+      "name": "Patuakhali",
+      "bn_name": "পটুয়াখালী",
+      "slug": "patuakhali"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 48,
+    "fields": {
+      "division": 5,
+      "name": "Pirojpur",
+      "bn_name": "পিরোজপুর",
+      "slug": "pirojpur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 49,
+    "fields": {
+      "division": 6,
+      "name": "Habiganj",
+      "bn_name": "হবিগঞ্জ",
+      "slug": "habiganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 50,
+    "fields": {
+      "division": 6,
+      "name": "Moulvibazar",
+      "bn_name": "মৌলভীবাজার",
+      "slug": "moulvibazar"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 51,
+    "fields": {
+      "division": 6,
+      "name": "Sunamganj",
+      "bn_name": "সুনামগঞ্জ",
+      "slug": "sunamganj"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 52,
+    "fields": {
+      "division": 6,
+      "name": "Sylhet",
+      "bn_name": "সিলেট",
+      "slug": "sylhet"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 53,
+    "fields": {
+      "division": 7,
+      "name": "Dinajpur",
+      "bn_name": "দিনাজপুর",
+      "slug": "dinajpur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 54,
+    "fields": {
+      "division": 7,
+      "name": "Gaibandha",
+      "bn_name": "গাইবান্ধা",
+      "slug": "gaibandha"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 55,
+    "fields": {
+      "division": 7,
+      "name": "Kurigram",
+      "bn_name": "কুড়িগ্রাম",
+      "slug": "kurigram"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 56,
+    "fields": {
+      "division": 7,
+      "name": "Lalmonirhat",
+      "bn_name": "লালমনিরহাট",
+      "slug": "lalmonirhat"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 57,
+    "fields": {
+      "division": 7,
+      "name": "Nilphamari",
+      "bn_name": "নীলফামারী",
+      "slug": "nilphamari"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 58,
+    "fields": {
+      "division": 7,
+      "name": "Panchagarh",
+      "bn_name": "পঞ্চগড়",
+      "slug": "panchagarh"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 59,
+    "fields": {
+      "division": 7,
+      "name": "Rangpur",
+      "bn_name": "রংপুর",
+      "slug": "rangpur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 60,
+    "fields": {
+      "division": 7,
+      "name": "Thakurgaon",
+      "bn_name": "ঠাকুরগাঁও",
+      "slug": "thakurgaon"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 61,
+    "fields": {
+      "division": 8,
+      "name": "Jamalpur",
+      "bn_name": "জামালপুর",
+      "slug": "jamalpur"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 62,
+    "fields": {
+      "division": 8,
+      "name": "Mymensingh",
+      "bn_name": "ময়মনসিংহ",
+      "slug": "mymensingh"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 63,
+    "fields": {
+      "division": 8,
+      "name": "Netrokona",
+      "bn_name": "নেত্রকোনা",
+      "slug": "netrokona"
+    }
+  },
+  {
+    "model": "locations.district",
+    "pk": 64,
+    "fields": {
+      "division": 8,
+      "name": "Sherpur",
+      "bn_name": "শেরপুর",
+      "slug": "sherpur"
+    }
+  }
+]

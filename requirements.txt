@@ -1,0 +1,67 @@
+# ============================================================
+# Multi-Vendor Marketplace Backend - Python dependencies
+# Stack: Django + Django REST Framework + PostgreSQL + Redis + Celery + Stripe (Connect + Billing)
+# Install:  pip install -r requirements.txt
+# See ../plan.md for the full project plan and functional requirements.
+# ============================================================
+
+# ---------- Core framework ----------
+Django>=5.2,<6.1
+djangorestframework>=3.16
+django-cors-headers>=4.7          # allow the React frontend to call the API
+django-filter>=25.1               # product filtering (category, vendor, price range, rating)
+
+# ---------- Authentication & permissions ----------
+djangorestframework-simplejwt>=5.5   # JWT login for customers / vendors / admins
+django-allauth>=65.0                 # registration, email verification, password reset, social login
+
+# ---------- Database & caching ----------
+psycopg[binary]>=3.2              # PostgreSQL driver
+dj-database-url>=3.0              # read DATABASE_URL from environment
+django-redis>=5.4                 # Redis cache (product listings, sessions, rate limiting)
+
+# ---------- Payments, vendor payouts & subscriptions ----------
+stripe>=12.0                      # Checkout/PaymentIntents, Stripe Connect (vendor payouts),
+                                  # Stripe Billing (customer membership subscriptions), webhooks
+# sslcommerz-lib>=1.0             # optional: SSLCommerz (bKash/Nagad/local cards in Bangladesh)
+
+# ---------- Product images / media ----------
+Pillow>=11.3                      # ImageField support (product & store images)
+django-storages>=1.14             # store media on S3 / compatible storage in production
+boto3>=1.40                       # AWS S3 client used by django-storages
+
+# ---------- Vendor tools ----------
+django-import-export>=4.3         # bulk product upload/export via CSV/Excel for vendors & admin
+
+# ---------- Background tasks ----------
+# emails, payout transfers, subscription expiry, low-stock alerts, order auto-completion
+celery>=5.5
+redis>=6.0
+django-celery-beat>=2.8           # scheduled jobs (periodic payouts, expire memberships)
+
+# ---------- Email ----------
+django-anymail>=13.0              # transactional email via SendGrid/Mailgun/Brevo etc.
+
+# ---------- AI (Google Gemini) ----------
+google-genai>=1.0                 # official Gemini SDK for the shop chatbot (function calling)
+
+# ---------- API documentation ----------
+drf-spectacular>=0.28             # OpenAPI / Swagger docs
+
+# ---------- Configuration & security ----------
+python-dotenv>=1.1                # load secrets (Stripe keys, DB URL) from .env
+django-environ>=0.12
+
+# ---------- Production server & static files ----------
+whitenoise>=6.9                   # serve static files
+gunicorn>=23.0; sys_platform != "win32"   # WSGI server for Linux production (not used on Windows dev)
+
+# ---------- Monitoring ----------
+sentry-sdk>=2.30                  # error tracking in production
+
+# ---------- Testing & code quality ----------
+pytest>=8.4
+pytest-django>=4.11
+pytest-cov>=6.2
+factory-boy>=3.3
+ruff>=0.12                        # linter + formatter

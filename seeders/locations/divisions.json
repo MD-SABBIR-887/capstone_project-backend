@@ -1,0 +1,74 @@
+[
+  {
+    "model": "locations.division",
+    "pk": 1,
+    "fields": {
+      "name": "Dhaka",
+      "bn_name": "ঢাকা",
+      "slug": "dhaka"
+    }
+  },
+  {
+    "model": "locations.division",
+    "pk": 2,
+    "fields": {
+      "name": "Chattogram",
+      "bn_name": "চট্টগ্রাম",
+      "slug": "chattogram"
+    }
+  },
+  {
+    "model": "locations.division",
+    "pk": 3,
+    "fields": {
+      "name": "Rajshahi",
+      "bn_name": "রাজশাহী",
+      "slug": "rajshahi"
+    }
+  },
+  {
+    "model": "locations.division",
+    "pk": 4,
+    "fields": {
+      "name": "Khulna",
+      "bn_name": "খুলনা",
+      "slug": "khulna"
+    }
+  },
+  {
+    "model": "locations.division",
+    "pk": 5,
+    "fields": {
+      "name": "Barishal",
+      "bn_name": "বরিশাল",
+      "slug": "barishal"
+    }
+  },
+  {
+    "model": "locations.division",
+    "pk": 6,
+    "fields": {
+      "name": "Sylhet",
+      "bn_name": "সিলেট",
+      "slug": "sylhet"
+    }
+  },
+  {
+    "model": "locations.division",
+    "pk": 7,
+    "fields": {
+      "name": "Rangpur",
+      "bn_name": "রংপুর",
+      "slug": "rangpur"
+    }
+  },
+  {
+    "model": "locations.division",
+    "pk": 8,
+    "fields": {
+      "name": "Mymensingh",
+      "bn_name": "ময়মনসিংহ",
+      "slug": "mymensingh"
+    }
+  }
+]

@@ -1,0 +1,6195 @@
+[
+  {
+    "model": "locations.upazila",
+    "pk": 1,
+    "fields": {
+      "district": 1,
+      "name": "Adabor",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 2,
+    "fields": {
+      "district": 1,
+      "name": "Badda",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 3,
+    "fields": {
+      "district": 1,
+      "name": "Banani",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 4,
+    "fields": {
+      "district": 1,
+      "name": "Bangshal",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 5,
+    "fields": {
+      "district": 1,
+      "name": "Bhashantek",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 6,
+    "fields": {
+      "district": 1,
+      "name": "Bhatara",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 7,
+    "fields": {
+      "district": 1,
+      "name": "Biman Bandar",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 8,
+    "fields": {
+      "district": 1,
+      "name": "Cantonment",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 9,
+    "fields": {
+      "district": 1,
+      "name": "Chawkbazar",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 10,
+    "fields": {
+      "district": 1,
+      "name": "Dakshinkhan",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 11,
+    "fields": {
+      "district": 1,
+      "name": "Darus Salam",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 12,
+    "fields": {
+      "district": 1,
+      "name": "Demra",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 13,
+    "fields": {
+      "district": 1,
+      "name": "Dhanmondi",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 14,
+    "fields": {
+      "district": 1,
+      "name": "Gendaria",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 15,
+    "fields": {
+      "district": 1,
+      "name": "Gulshan",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 16,
+    "fields": {
+      "district": 1,
+      "name": "Hatirjheel",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 17,
+    "fields": {
+      "district": 1,
+      "name": "Hazaribagh",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 18,
+    "fields": {
+      "district": 1,
+      "name": "Jatrabari",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 19,
+    "fields": {
+      "district": 1,
+      "name": "Kadamtali",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 20,
+    "fields": {
+      "district": 1,
+      "name": "Kafrul",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 21,
+    "fields": {
+      "district": 1,
+      "name": "Kalabagan",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 22,
+    "fields": {
+      "district": 1,
+      "name": "Kamrangirchar",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 23,
+    "fields": {
+      "district": 1,
+      "name": "Khilgaon",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 24,
+    "fields": {
+      "district": 1,
+      "name": "Khilkhet",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 25,
+    "fields": {
+      "district": 1,
+      "name": "Kotwali",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 26,
+    "fields": {
+      "district": 1,
+      "name": "Lalbagh",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 27,
+    "fields": {
+      "district": 1,
+      "name": "Mirpur",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 28,
+    "fields": {
+      "district": 1,
+      "name": "Mohammadpur",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 29,
+    "fields": {
+      "district": 1,
+      "name": "Motijheel",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 30,
+    "fields": {
+      "district": 1,
+      "name": "Mugda",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 31,
+    "fields": {
+      "district": 1,
+      "name": "New Market",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 32,
+    "fields": {
+      "district": 1,
+      "name": "Pallabi",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 33,
+    "fields": {
+      "district": 1,
+      "name": "Paltan",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 34,
+    "fields": {
+      "district": 1,
+      "name": "Ramna",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 35,
+    "fields": {
+      "district": 1,
+      "name": "Rampura",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 36,
+    "fields": {
+      "district": 1,
+      "name": "Rupnagar",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 37,
+    "fields": {
+      "district": 1,
+      "name": "Sabujbagh",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 38,
+    "fields": {
+      "district": 1,
+      "name": "Shah Ali",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 39,
+    "fields": {
+      "district": 1,
+      "name": "Shahbagh",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 40,
+    "fields": {
+      "district": 1,
+      "name": "Shahjahanpur",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 41,
+    "fields": {
+      "district": 1,
+      "name": "Sher-e-Bangla Nagar",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 42,
+    "fields": {
+      "district": 1,
+      "name": "Shyampur",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 43,
+    "fields": {
+      "district": 1,
+      "name": "Sutrapur",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 44,
+    "fields": {
+      "district": 1,
+      "name": "Tejgaon",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 45,
+    "fields": {
+      "district": 1,
+      "name": "Tejgaon Industrial Area",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 46,
+    "fields": {
+      "district": 1,
+      "name": "Turag",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 47,
+    "fields": {
+      "district": 1,
+      "name": "Uttara East",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 48,
+    "fields": {
+      "district": 1,
+      "name": "Uttara West",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 49,
+    "fields": {
+      "district": 1,
+      "name": "Uttarkhan",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 50,
+    "fields": {
+      "district": 1,
+      "name": "Vatara",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 51,
+    "fields": {
+      "district": 1,
+      "name": "Wari",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "inside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 52,
+    "fields": {
+      "district": 1,
+      "name": "Dhamrai",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 53,
+    "fields": {
+      "district": 1,
+      "name": "Dohar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 54,
+    "fields": {
+      "district": 1,
+      "name": "Keraniganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 55,
+    "fields": {
+      "district": 1,
+      "name": "Nawabganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 56,
+    "fields": {
+      "district": 1,
+      "name": "Savar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 57,
+    "fields": {
+      "district": 2,
+      "name": "Faridpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 58,
+    "fields": {
+      "district": 2,
+      "name": "Alfadanga",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 59,
+    "fields": {
+      "district": 2,
+      "name": "Bhanga",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 60,
+    "fields": {
+      "district": 2,
+      "name": "Boalmari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 61,
+    "fields": {
+      "district": 2,
+      "name": "Charbhadrasan",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 62,
+    "fields": {
+      "district": 2,
+      "name": "Madhukhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 63,
+    "fields": {
+      "district": 2,
+      "name": "Nagarkanda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 64,
+    "fields": {
+      "district": 2,
+      "name": "Sadarpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 65,
+    "fields": {
+      "district": 2,
+      "name": "Saltha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 66,
+    "fields": {
+      "district": 3,
+      "name": "Gazipur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 67,
+    "fields": {
+      "district": 3,
+      "name": "Kaliakair",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 68,
+    "fields": {
+      "district": 3,
+      "name": "Kaliganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 69,
+    "fields": {
+      "district": 3,
+      "name": "Kapasia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 70,
+    "fields": {
+      "district": 3,
+      "name": "Sreepur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 71,
+    "fields": {
+      "district": 4,
+      "name": "Gopalganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 72,
+    "fields": {
+      "district": 4,
+      "name": "Kashiani",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 73,
+    "fields": {
+      "district": 4,
+      "name": "Kotalipara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 74,
+    "fields": {
+      "district": 4,
+      "name": "Muksudpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 75,
+    "fields": {
+      "district": 4,
+      "name": "Tungipara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 76,
+    "fields": {
+      "district": 5,
+      "name": "Kishoreganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 77,
+    "fields": {
+      "district": 5,
+      "name": "Austagram",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 78,
+    "fields": {
+      "district": 5,
+      "name": "Bajitpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 79,
+    "fields": {
+      "district": 5,
+      "name": "Bhairab",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 80,
+    "fields": {
+      "district": 5,
+      "name": "Hossainpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 81,
+    "fields": {
+      "district": 5,
+      "name": "Itna",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 82,
+    "fields": {
+      "district": 5,
+      "name": "Karimganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 83,
+    "fields": {
+      "district": 5,
+      "name": "Katiadi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 84,
+    "fields": {
+      "district": 5,
+      "name": "Kuliarchar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 85,
+    "fields": {
+      "district": 5,
+      "name": "Mithamain",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 86,
+    "fields": {
+      "district": 5,
+      "name": "Nikli",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 87,
+    "fields": {
+      "district": 5,
+      "name": "Pakundia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 88,
+    "fields": {
+      "district": 5,
+      "name": "Tarail",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 89,
+    "fields": {
+      "district": 6,
+      "name": "Madaripur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 90,
+    "fields": {
+      "district": 6,
+      "name": "Dasar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 91,
+    "fields": {
+      "district": 6,
+      "name": "Kalkini",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 92,
+    "fields": {
+      "district": 6,
+      "name": "Rajoir",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 93,
+    "fields": {
+      "district": 6,
+      "name": "Shibchar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 94,
+    "fields": {
+      "district": 7,
+      "name": "Manikganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 95,
+    "fields": {
+      "district": 7,
+      "name": "Daulatpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 96,
+    "fields": {
+      "district": 7,
+      "name": "Ghior",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 97,
+    "fields": {
+      "district": 7,
+      "name": "Harirampur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 98,
+    "fields": {
+      "district": 7,
+      "name": "Saturia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 99,
+    "fields": {
+      "district": 7,
+      "name": "Shibalaya",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 100,
+    "fields": {
+      "district": 7,
+      "name": "Singair",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 101,
+    "fields": {
+      "district": 8,
+      "name": "Munshiganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 102,
+    "fields": {
+      "district": 8,
+      "name": "Gazaria",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 103,
+    "fields": {
+      "district": 8,
+      "name": "Lohajang",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 104,
+    "fields": {
+      "district": 8,
+      "name": "Sirajdikhan",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 105,
+    "fields": {
+      "district": 8,
+      "name": "Sreenagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 106,
+    "fields": {
+      "district": 8,
+      "name": "Tongibari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 107,
+    "fields": {
+      "district": 9,
+      "name": "Narayanganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 108,
+    "fields": {
+      "district": 9,
+      "name": "Araihazar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 109,
+    "fields": {
+      "district": 9,
+      "name": "Bandar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 110,
+    "fields": {
+      "district": 9,
+      "name": "Rupganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 111,
+    "fields": {
+      "district": 9,
+      "name": "Sonargaon",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "sub_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 112,
+    "fields": {
+      "district": 10,
+      "name": "Narsingdi Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 113,
+    "fields": {
+      "district": 10,
+      "name": "Belabo",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 114,
+    "fields": {
+      "district": 10,
+      "name": "Monohardi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 115,
+    "fields": {
+      "district": 10,
+      "name": "Palash",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 116,
+    "fields": {
+      "district": 10,
+      "name": "Raipura",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 117,
+    "fields": {
+      "district": 10,
+      "name": "Shibpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 118,
+    "fields": {
+      "district": 11,
+      "name": "Rajbari Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 119,
+    "fields": {
+      "district": 11,
+      "name": "Baliakandi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 120,
+    "fields": {
+      "district": 11,
+      "name": "Goalanda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 121,
+    "fields": {
+      "district": 11,
+      "name": "Kalukhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 122,
+    "fields": {
+      "district": 11,
+      "name": "Pangsha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 123,
+    "fields": {
+      "district": 12,
+      "name": "Shariatpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 124,
+    "fields": {
+      "district": 12,
+      "name": "Bhedarganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 125,
+    "fields": {
+      "district": 12,
+      "name": "Damudya",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 126,
+    "fields": {
+      "district": 12,
+      "name": "Gosairhat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 127,
+    "fields": {
+      "district": 12,
+      "name": "Naria",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 128,
+    "fields": {
+      "district": 12,
+      "name": "Zanjira",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 129,
+    "fields": {
+      "district": 13,
+      "name": "Tangail Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 130,
+    "fields": {
+      "district": 13,
+      "name": "Basail",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 131,
+    "fields": {
+      "district": 13,
+      "name": "Bhuapur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 132,
+    "fields": {
+      "district": 13,
+      "name": "Delduar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 133,
+    "fields": {
+      "district": 13,
+      "name": "Dhanbari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 134,
+    "fields": {
+      "district": 13,
+      "name": "Ghatail",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 135,
+    "fields": {
+      "district": 13,
+      "name": "Gopalpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 136,
+    "fields": {
+      "district": 13,
+      "name": "Kalihati",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 137,
+    "fields": {
+      "district": 13,
+      "name": "Madhupur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 138,
+    "fields": {
+      "district": 13,
+      "name": "Mirzapur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 139,
+    "fields": {
+      "district": 13,
+      "name": "Nagarpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 140,
+    "fields": {
+      "district": 13,
+      "name": "Sakhipur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 141,
+    "fields": {
+      "district": 14,
+      "name": "Bandarban Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 142,
+    "fields": {
+      "district": 14,
+      "name": "Alikadam",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 143,
+    "fields": {
+      "district": 14,
+      "name": "Lama",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 144,
+    "fields": {
+      "district": 14,
+      "name": "Naikhongchhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 145,
+    "fields": {
+      "district": 14,
+      "name": "Rowangchhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 146,
+    "fields": {
+      "district": 14,
+      "name": "Ruma",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 147,
+    "fields": {
+      "district": 14,
+      "name": "Thanchi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 148,
+    "fields": {
+      "district": 15,
+      "name": "Brahmanbaria Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 149,
+    "fields": {
+      "district": 15,
+      "name": "Akhaura",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 150,
+    "fields": {
+      "district": 15,
+      "name": "Ashuganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 151,
+    "fields": {
+      "district": 15,
+      "name": "Bancharampur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 152,
+    "fields": {
+      "district": 15,
+      "name": "Bijoynagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 153,
+    "fields": {
+      "district": 15,
+      "name": "Kasba",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 154,
+    "fields": {
+      "district": 15,
+      "name": "Nabinagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 155,
+    "fields": {
+      "district": 15,
+      "name": "Nasirnagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 156,
+    "fields": {
+      "district": 15,
+      "name": "Sarail",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 157,
+    "fields": {
+      "district": 16,
+      "name": "Chandpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 158,
+    "fields": {
+      "district": 16,
+      "name": "Faridganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 159,
+    "fields": {
+      "district": 16,
+      "name": "Haimchar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 160,
+    "fields": {
+      "district": 16,
+      "name": "Hajiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 161,
+    "fields": {
+      "district": 16,
+      "name": "Kachua",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 162,
+    "fields": {
+      "district": 16,
+      "name": "Matlab Dakshin",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 163,
+    "fields": {
+      "district": 16,
+      "name": "Matlab Uttar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 164,
+    "fields": {
+      "district": 16,
+      "name": "Shahrasti",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 165,
+    "fields": {
+      "district": 17,
+      "name": "Akbar Shah",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 166,
+    "fields": {
+      "district": 17,
+      "name": "Bakalia",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 167,
+    "fields": {
+      "district": 17,
+      "name": "Bandar",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 168,
+    "fields": {
+      "district": 17,
+      "name": "Bayazid Bostami",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 169,
+    "fields": {
+      "district": 17,
+      "name": "Chandgaon",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 170,
+    "fields": {
+      "district": 17,
+      "name": "Chawkbazar",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 171,
+    "fields": {
+      "district": 17,
+      "name": "Double Mooring",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 172,
+    "fields": {
+      "district": 17,
+      "name": "EPZ",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 173,
+    "fields": {
+      "district": 17,
+      "name": "Halishahar",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 174,
+    "fields": {
+      "district": 17,
+      "name": "Khulshi",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 175,
+    "fields": {
+      "district": 17,
+      "name": "Kotwali",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 176,
+    "fields": {
+      "district": 17,
+      "name": "Pahartali",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 177,
+    "fields": {
+      "district": 17,
+      "name": "Panchlaish",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 178,
+    "fields": {
+      "district": 17,
+      "name": "Patenga",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 179,
+    "fields": {
+      "district": 17,
+      "name": "Sadarghat",
+      "bn_name": "",
+      "kind": "metro_thana",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 180,
+    "fields": {
+      "district": 17,
+      "name": "Anwara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 181,
+    "fields": {
+      "district": 17,
+      "name": "Banshkhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 182,
+    "fields": {
+      "district": 17,
+      "name": "Boalkhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 183,
+    "fields": {
+      "district": 17,
+      "name": "Chandanaish",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 184,
+    "fields": {
+      "district": 17,
+      "name": "Fatikchhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 185,
+    "fields": {
+      "district": 17,
+      "name": "Hathazari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 186,
+    "fields": {
+      "district": 17,
+      "name": "Karnaphuli",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 187,
+    "fields": {
+      "district": 17,
+      "name": "Lohagara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 188,
+    "fields": {
+      "district": 17,
+      "name": "Mirsharai",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 189,
+    "fields": {
+      "district": 17,
+      "name": "Patiya",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 190,
+    "fields": {
+      "district": 17,
+      "name": "Rangunia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 191,
+    "fields": {
+      "district": 17,
+      "name": "Raozan",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 192,
+    "fields": {
+      "district": 17,
+      "name": "Sandwip",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 193,
+    "fields": {
+      "district": 17,
+      "name": "Satkania",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 194,
+    "fields": {
+      "district": 17,
+      "name": "Sitakunda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 195,
+    "fields": {
+      "district": 18,
+      "name": "Cox's Bazar Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 196,
+    "fields": {
+      "district": 18,
+      "name": "Chakaria",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 197,
+    "fields": {
+      "district": 18,
+      "name": "Eidgaon",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 198,
+    "fields": {
+      "district": 18,
+      "name": "Kutubdia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 199,
+    "fields": {
+      "district": 18,
+      "name": "Maheshkhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 200,
+    "fields": {
+      "district": 18,
+      "name": "Pekua",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 201,
+    "fields": {
+      "district": 18,
+      "name": "Ramu",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 202,
+    "fields": {
+      "district": 18,
+      "name": "Teknaf",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 203,
+    "fields": {
+      "district": 18,
+      "name": "Ukhiya",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 204,
+    "fields": {
+      "district": 19,
+      "name": "Cumilla Adarsha Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 205,
+    "fields": {
+      "district": 19,
+      "name": "Cumilla Sadar Dakshin",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 206,
+    "fields": {
+      "district": 19,
+      "name": "Barura",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 207,
+    "fields": {
+      "district": 19,
+      "name": "Brahmanpara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 208,
+    "fields": {
+      "district": 19,
+      "name": "Burichang",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 209,
+    "fields": {
+      "district": 19,
+      "name": "Chandina",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 210,
+    "fields": {
+      "district": 19,
+      "name": "Chauddagram",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 211,
+    "fields": {
+      "district": 19,
+      "name": "Daudkandi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 212,
+    "fields": {
+      "district": 19,
+      "name": "Debidwar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 213,
+    "fields": {
+      "district": 19,
+      "name": "Homna",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 214,
+    "fields": {
+      "district": 19,
+      "name": "Laksam",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 215,
+    "fields": {
+      "district": 19,
+      "name": "Lalmai",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 216,
+    "fields": {
+      "district": 19,
+      "name": "Meghna",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 217,
+    "fields": {
+      "district": 19,
+      "name": "Monohorganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 218,
+    "fields": {
+      "district": 19,
+      "name": "Muradnagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 219,
+    "fields": {
+      "district": 19,
+      "name": "Nangalkot",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 220,
+    "fields": {
+      "district": 19,
+      "name": "Titas",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 221,
+    "fields": {
+      "district": 20,
+      "name": "Feni Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 222,
+    "fields": {
+      "district": 20,
+      "name": "Chhagalnaiya",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 223,
+    "fields": {
+      "district": 20,
+      "name": "Daganbhuiyan",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 224,
+    "fields": {
+      "district": 20,
+      "name": "Fulgazi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 225,
+    "fields": {
+      "district": 20,
+      "name": "Parshuram",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 226,
+    "fields": {
+      "district": 20,
+      "name": "Sonagazi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 227,
+    "fields": {
+      "district": 21,
+      "name": "Khagrachhari Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 228,
+    "fields": {
+      "district": 21,
+      "name": "Dighinala",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 229,
+    "fields": {
+      "district": 21,
+      "name": "Guimara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 230,
+    "fields": {
+      "district": 21,
+      "name": "Lakshmichhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 231,
+    "fields": {
+      "district": 21,
+      "name": "Mahalchhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 232,
+    "fields": {
+      "district": 21,
+      "name": "Manikchhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 233,
+    "fields": {
+      "district": 21,
+      "name": "Matiranga",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 234,
+    "fields": {
+      "district": 21,
+      "name": "Panchhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 235,
+    "fields": {
+      "district": 21,
+      "name": "Ramgarh",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 236,
+    "fields": {
+      "district": 22,
+      "name": "Lakshmipur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 237,
+    "fields": {
+      "district": 22,
+      "name": "Kamalnagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 238,
+    "fields": {
+      "district": 22,
+      "name": "Raipur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 239,
+    "fields": {
+      "district": 22,
+      "name": "Ramganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 240,
+    "fields": {
+      "district": 22,
+      "name": "Ramgati",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 241,
+    "fields": {
+      "district": 23,
+      "name": "Noakhali Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 242,
+    "fields": {
+      "district": 23,
+      "name": "Begumganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 243,
+    "fields": {
+      "district": 23,
+      "name": "Chatkhil",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 244,
+    "fields": {
+      "district": 23,
+      "name": "Companiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 245,
+    "fields": {
+      "district": 23,
+      "name": "Hatiya",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 246,
+    "fields": {
+      "district": 23,
+      "name": "Kabirhat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 247,
+    "fields": {
+      "district": 23,
+      "name": "Senbagh",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 248,
+    "fields": {
+      "district": 23,
+      "name": "Sonaimuri",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 249,
+    "fields": {
+      "district": 23,
+      "name": "Subarnachar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 250,
+    "fields": {
+      "district": 24,
+      "name": "Rangamati Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 251,
+    "fields": {
+      "district": 24,
+      "name": "Baghaichhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 252,
+    "fields": {
+      "district": 24,
+      "name": "Barkal",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 253,
+    "fields": {
+      "district": 24,
+      "name": "Belaichhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 254,
+    "fields": {
+      "district": 24,
+      "name": "Juraichhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 255,
+    "fields": {
+      "district": 24,
+      "name": "Kaptai",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 256,
+    "fields": {
+      "district": 24,
+      "name": "Kawkhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 257,
+    "fields": {
+      "district": 24,
+      "name": "Langadu",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 258,
+    "fields": {
+      "district": 24,
+      "name": "Naniarchar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 259,
+    "fields": {
+      "district": 24,
+      "name": "Rajasthali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 260,
+    "fields": {
+      "district": 25,
+      "name": "Bogura Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 261,
+    "fields": {
+      "district": 25,
+      "name": "Adamdighi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 262,
+    "fields": {
+      "district": 25,
+      "name": "Dhunat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 263,
+    "fields": {
+      "district": 25,
+      "name": "Dhupchanchia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 264,
+    "fields": {
+      "district": 25,
+      "name": "Gabtali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 265,
+    "fields": {
+      "district": 25,
+      "name": "Kahaloo",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 266,
+    "fields": {
+      "district": 25,
+      "name": "Nandigram",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 267,
+    "fields": {
+      "district": 25,
+      "name": "Sariakandi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 268,
+    "fields": {
+      "district": 25,
+      "name": "Shajahanpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 269,
+    "fields": {
+      "district": 25,
+      "name": "Sherpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 270,
+    "fields": {
+      "district": 25,
+      "name": "Shibganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 271,
+    "fields": {
+      "district": 25,
+      "name": "Sonatala",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 272,
+    "fields": {
+      "district": 26,
+      "name": "Chapainawabganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 273,
+    "fields": {
+      "district": 26,
+      "name": "Bholahat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 274,
+    "fields": {
+      "district": 26,
+      "name": "Gomastapur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 275,
+    "fields": {
+      "district": 26,
+      "name": "Nachole",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 276,
+    "fields": {
+      "district": 26,
+      "name": "Shibganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 277,
+    "fields": {
+      "district": 27,
+      "name": "Joypurhat Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 278,
+    "fields": {
+      "district": 27,
+      "name": "Akkelpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 279,
+    "fields": {
+      "district": 27,
+      "name": "Kalai",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 280,
+    "fields": {
+      "district": 27,
+      "name": "Khetlal",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 281,
+    "fields": {
+      "district": 27,
+      "name": "Panchbibi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 282,
+    "fields": {
+      "district": 28,
+      "name": "Naogaon Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 283,
+    "fields": {
+      "district": 28,
+      "name": "Atrai",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 284,
+    "fields": {
+      "district": 28,
+      "name": "Badalgachhi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 285,
+    "fields": {
+      "district": 28,
+      "name": "Dhamoirhat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 286,
+    "fields": {
+      "district": 28,
+      "name": "Manda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 287,
+    "fields": {
+      "district": 28,
+      "name": "Mohadevpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 288,
+    "fields": {
+      "district": 28,
+      "name": "Niamatpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 289,
+    "fields": {
+      "district": 28,
+      "name": "Patnitala",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 290,
+    "fields": {
+      "district": 28,
+      "name": "Porsha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 291,
+    "fields": {
+      "district": 28,
+      "name": "Raninagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 292,
+    "fields": {
+      "district": 28,
+      "name": "Sapahar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 293,
+    "fields": {
+      "district": 29,
+      "name": "Natore Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 294,
+    "fields": {
+      "district": 29,
+      "name": "Bagatipara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 295,
+    "fields": {
+      "district": 29,
+      "name": "Baraigram",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 296,
+    "fields": {
+      "district": 29,
+      "name": "Gurudaspur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 297,
+    "fields": {
+      "district": 29,
+      "name": "Lalpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 298,
+    "fields": {
+      "district": 29,
+      "name": "Naldanga",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 299,
+    "fields": {
+      "district": 29,
+      "name": "Singra",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 300,
+    "fields": {
+      "district": 30,
+      "name": "Pabna Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 301,
+    "fields": {
+      "district": 30,
+      "name": "Atgharia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 302,
+    "fields": {
+      "district": 30,
+      "name": "Bera",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 303,
+    "fields": {
+      "district": 30,
+      "name": "Bhangura",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 304,
+    "fields": {
+      "district": 30,
+      "name": "Chatmohar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 305,
+    "fields": {
+      "district": 30,
+      "name": "Faridpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 306,
+    "fields": {
+      "district": 30,
+      "name": "Ishwardi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 307,
+    "fields": {
+      "district": 30,
+      "name": "Santhia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 308,
+    "fields": {
+      "district": 30,
+      "name": "Sujanagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 309,
+    "fields": {
+      "district": 31,
+      "name": "Rajshahi City Corporation",
+      "bn_name": "",
+      "kind": "city_corporation",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 310,
+    "fields": {
+      "district": 31,
+      "name": "Bagha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 311,
+    "fields": {
+      "district": 31,
+      "name": "Bagmara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 312,
+    "fields": {
+      "district": 31,
+      "name": "Charghat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 313,
+    "fields": {
+      "district": 31,
+      "name": "Durgapur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 314,
+    "fields": {
+      "district": 31,
+      "name": "Godagari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 315,
+    "fields": {
+      "district": 31,
+      "name": "Mohanpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 316,
+    "fields": {
+      "district": 31,
+      "name": "Paba",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 317,
+    "fields": {
+      "district": 31,
+      "name": "Puthia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 318,
+    "fields": {
+      "district": 31,
+      "name": "Tanore",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 319,
+    "fields": {
+      "district": 32,
+      "name": "Sirajganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 320,
+    "fields": {
+      "district": 32,
+      "name": "Belkuchi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 321,
+    "fields": {
+      "district": 32,
+      "name": "Chauhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 322,
+    "fields": {
+      "district": 32,
+      "name": "Kamarkhanda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 323,
+    "fields": {
+      "district": 32,
+      "name": "Kazipur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 324,
+    "fields": {
+      "district": 32,
+      "name": "Raiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 325,
+    "fields": {
+      "district": 32,
+      "name": "Shahjadpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 326,
+    "fields": {
+      "district": 32,
+      "name": "Tarash",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 327,
+    "fields": {
+      "district": 32,
+      "name": "Ullahpara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 328,
+    "fields": {
+      "district": 33,
+      "name": "Bagerhat Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 329,
+    "fields": {
+      "district": 33,
+      "name": "Chitalmari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 330,
+    "fields": {
+      "district": 33,
+      "name": "Fakirhat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 331,
+    "fields": {
+      "district": 33,
+      "name": "Kachua",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 332,
+    "fields": {
+      "district": 33,
+      "name": "Mollahat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 333,
+    "fields": {
+      "district": 33,
+      "name": "Mongla",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 334,
+    "fields": {
+      "district": 33,
+      "name": "Morrelganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 335,
+    "fields": {
+      "district": 33,
+      "name": "Rampal",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 336,
+    "fields": {
+      "district": 33,
+      "name": "Sarankhola",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 337,
+    "fields": {
+      "district": 34,
+      "name": "Chuadanga Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 338,
+    "fields": {
+      "district": 34,
+      "name": "Alamdanga",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 339,
+    "fields": {
+      "district": 34,
+      "name": "Damurhuda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 340,
+    "fields": {
+      "district": 34,
+      "name": "Jibannagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 341,
+    "fields": {
+      "district": 35,
+      "name": "Jashore Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 342,
+    "fields": {
+      "district": 35,
+      "name": "Abhaynagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 343,
+    "fields": {
+      "district": 35,
+      "name": "Bagherpara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 344,
+    "fields": {
+      "district": 35,
+      "name": "Chaugachha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 345,
+    "fields": {
+      "district": 35,
+      "name": "Jhikargachha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 346,
+    "fields": {
+      "district": 35,
+      "name": "Keshabpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 347,
+    "fields": {
+      "district": 35,
+      "name": "Manirampur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 348,
+    "fields": {
+      "district": 35,
+      "name": "Sharsha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 349,
+    "fields": {
+      "district": 36,
+      "name": "Jhenaidah Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 350,
+    "fields": {
+      "district": 36,
+      "name": "Harinakunda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 351,
+    "fields": {
+      "district": 36,
+      "name": "Kaliganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 352,
+    "fields": {
+      "district": 36,
+      "name": "Kotchandpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 353,
+    "fields": {
+      "district": 36,
+      "name": "Maheshpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 354,
+    "fields": {
+      "district": 36,
+      "name": "Shailkupa",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 355,
+    "fields": {
+      "district": 37,
+      "name": "Khulna City Corporation",
+      "bn_name": "",
+      "kind": "city_corporation",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 356,
+    "fields": {
+      "district": 37,
+      "name": "Batiaghata",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 357,
+    "fields": {
+      "district": 37,
+      "name": "Dacope",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 358,
+    "fields": {
+      "district": 37,
+      "name": "Dighalia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 359,
+    "fields": {
+      "district": 37,
+      "name": "Dumuria",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 360,
+    "fields": {
+      "district": 37,
+      "name": "Koyra",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 361,
+    "fields": {
+      "district": 37,
+      "name": "Paikgachha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 362,
+    "fields": {
+      "district": 37,
+      "name": "Phultala",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 363,
+    "fields": {
+      "district": 37,
+      "name": "Rupsha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 364,
+    "fields": {
+      "district": 37,
+      "name": "Terokhada",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 365,
+    "fields": {
+      "district": 38,
+      "name": "Kushtia Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 366,
+    "fields": {
+      "district": 38,
+      "name": "Bheramara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 367,
+    "fields": {
+      "district": 38,
+      "name": "Daulatpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 368,
+    "fields": {
+      "district": 38,
+      "name": "Khoksa",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 369,
+    "fields": {
+      "district": 38,
+      "name": "Kumarkhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 370,
+    "fields": {
+      "district": 38,
+      "name": "Mirpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 371,
+    "fields": {
+      "district": 39,
+      "name": "Magura Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 372,
+    "fields": {
+      "district": 39,
+      "name": "Mohammadpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 373,
+    "fields": {
+      "district": 39,
+      "name": "Shalikha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 374,
+    "fields": {
+      "district": 39,
+      "name": "Sreepur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 375,
+    "fields": {
+      "district": 40,
+      "name": "Meherpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 376,
+    "fields": {
+      "district": 40,
+      "name": "Gangni",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 377,
+    "fields": {
+      "district": 40,
+      "name": "Mujibnagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 378,
+    "fields": {
+      "district": 41,
+      "name": "Narail Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 379,
+    "fields": {
+      "district": 41,
+      "name": "Kalia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 380,
+    "fields": {
+      "district": 41,
+      "name": "Lohagara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 381,
+    "fields": {
+      "district": 42,
+      "name": "Satkhira Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 382,
+    "fields": {
+      "district": 42,
+      "name": "Assasuni",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 383,
+    "fields": {
+      "district": 42,
+      "name": "Debhata",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 384,
+    "fields": {
+      "district": 42,
+      "name": "Kalaroa",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 385,
+    "fields": {
+      "district": 42,
+      "name": "Kaliganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 386,
+    "fields": {
+      "district": 42,
+      "name": "Shyamnagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 387,
+    "fields": {
+      "district": 42,
+      "name": "Tala",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 388,
+    "fields": {
+      "district": 43,
+      "name": "Barguna Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 389,
+    "fields": {
+      "district": 43,
+      "name": "Amtali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 390,
+    "fields": {
+      "district": 43,
+      "name": "Bamna",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 391,
+    "fields": {
+      "district": 43,
+      "name": "Betagi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 392,
+    "fields": {
+      "district": 43,
+      "name": "Patharghata",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 393,
+    "fields": {
+      "district": 43,
+      "name": "Taltali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 394,
+    "fields": {
+      "district": 44,
+      "name": "Barishal Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 395,
+    "fields": {
+      "district": 44,
+      "name": "Agailjhara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 396,
+    "fields": {
+      "district": 44,
+      "name": "Babuganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 397,
+    "fields": {
+      "district": 44,
+      "name": "Bakerganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 398,
+    "fields": {
+      "district": 44,
+      "name": "Banaripara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 399,
+    "fields": {
+      "district": 44,
+      "name": "Gaurnadi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 400,
+    "fields": {
+      "district": 44,
+      "name": "Hizla",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 401,
+    "fields": {
+      "district": 44,
+      "name": "Mehendiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 402,
+    "fields": {
+      "district": 44,
+      "name": "Muladi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 403,
+    "fields": {
+      "district": 44,
+      "name": "Wazirpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 404,
+    "fields": {
+      "district": 45,
+      "name": "Bhola Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 405,
+    "fields": {
+      "district": 45,
+      "name": "Borhanuddin",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 406,
+    "fields": {
+      "district": 45,
+      "name": "Char Fasson",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 407,
+    "fields": {
+      "district": 45,
+      "name": "Daulatkhan",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 408,
+    "fields": {
+      "district": 45,
+      "name": "Lalmohan",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 409,
+    "fields": {
+      "district": 45,
+      "name": "Manpura",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 410,
+    "fields": {
+      "district": 45,
+      "name": "Tazumuddin",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 411,
+    "fields": {
+      "district": 46,
+      "name": "Jhalokati Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 412,
+    "fields": {
+      "district": 46,
+      "name": "Kathalia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 413,
+    "fields": {
+      "district": 46,
+      "name": "Nalchity",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 414,
+    "fields": {
+      "district": 46,
+      "name": "Rajapur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 415,
+    "fields": {
+      "district": 47,
+      "name": "Patuakhali Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 416,
+    "fields": {
+      "district": 47,
+      "name": "Bauphal",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 417,
+    "fields": {
+      "district": 47,
+      "name": "Dashmina",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 418,
+    "fields": {
+      "district": 47,
+      "name": "Dumki",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 419,
+    "fields": {
+      "district": 47,
+      "name": "Galachipa",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 420,
+    "fields": {
+      "district": 47,
+      "name": "Kalapara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 421,
+    "fields": {
+      "district": 47,
+      "name": "Mirzaganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 422,
+    "fields": {
+      "district": 47,
+      "name": "Rangabali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 423,
+    "fields": {
+      "district": 48,
+      "name": "Pirojpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 424,
+    "fields": {
+      "district": 48,
+      "name": "Bhandaria",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 425,
+    "fields": {
+      "district": 48,
+      "name": "Indurkani",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 426,
+    "fields": {
+      "district": 48,
+      "name": "Kawkhali",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 427,
+    "fields": {
+      "district": 48,
+      "name": "Mathbaria",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 428,
+    "fields": {
+      "district": 48,
+      "name": "Nazirpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 429,
+    "fields": {
+      "district": 48,
+      "name": "Nesarabad (Swarupkathi)",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 430,
+    "fields": {
+      "district": 49,
+      "name": "Habiganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 431,
+    "fields": {
+      "district": 49,
+      "name": "Ajmiriganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 432,
+    "fields": {
+      "district": 49,
+      "name": "Bahubal",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 433,
+    "fields": {
+      "district": 49,
+      "name": "Baniachong",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 434,
+    "fields": {
+      "district": 49,
+      "name": "Chunarughat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 435,
+    "fields": {
+      "district": 49,
+      "name": "Lakhai",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 436,
+    "fields": {
+      "district": 49,
+      "name": "Madhabpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 437,
+    "fields": {
+      "district": 49,
+      "name": "Nabiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 438,
+    "fields": {
+      "district": 49,
+      "name": "Shaistaganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 439,
+    "fields": {
+      "district": 50,
+      "name": "Moulvibazar Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 440,
+    "fields": {
+      "district": 50,
+      "name": "Barlekha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 441,
+    "fields": {
+      "district": 50,
+      "name": "Juri",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 442,
+    "fields": {
+      "district": 50,
+      "name": "Kamalganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 443,
+    "fields": {
+      "district": 50,
+      "name": "Kulaura",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 444,
+    "fields": {
+      "district": 50,
+      "name": "Rajnagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 445,
+    "fields": {
+      "district": 50,
+      "name": "Sreemangal",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 446,
+    "fields": {
+      "district": 51,
+      "name": "Sunamganj Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 447,
+    "fields": {
+      "district": 51,
+      "name": "Bishwambarpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 448,
+    "fields": {
+      "district": 51,
+      "name": "Chhatak",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 449,
+    "fields": {
+      "district": 51,
+      "name": "Derai",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 450,
+    "fields": {
+      "district": 51,
+      "name": "Dharampasha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 451,
+    "fields": {
+      "district": 51,
+      "name": "Dowarabazar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 452,
+    "fields": {
+      "district": 51,
+      "name": "Jagannathpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 453,
+    "fields": {
+      "district": 51,
+      "name": "Jamalganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 454,
+    "fields": {
+      "district": 51,
+      "name": "Madhyanagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 455,
+    "fields": {
+      "district": 51,
+      "name": "Shalla",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 456,
+    "fields": {
+      "district": 51,
+      "name": "Shantiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 457,
+    "fields": {
+      "district": 51,
+      "name": "Tahirpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 458,
+    "fields": {
+      "district": 52,
+      "name": "Sylhet Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 459,
+    "fields": {
+      "district": 52,
+      "name": "Balaganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 460,
+    "fields": {
+      "district": 52,
+      "name": "Beanibazar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 461,
+    "fields": {
+      "district": 52,
+      "name": "Bishwanath",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 462,
+    "fields": {
+      "district": 52,
+      "name": "Companiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 463,
+    "fields": {
+      "district": 52,
+      "name": "Dakshin Surma",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 464,
+    "fields": {
+      "district": 52,
+      "name": "Fenchuganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 465,
+    "fields": {
+      "district": 52,
+      "name": "Golapganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 466,
+    "fields": {
+      "district": 52,
+      "name": "Gowainghat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 467,
+    "fields": {
+      "district": 52,
+      "name": "Jaintiapur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 468,
+    "fields": {
+      "district": 52,
+      "name": "Kanaighat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 469,
+    "fields": {
+      "district": 52,
+      "name": "Osmani Nagar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 470,
+    "fields": {
+      "district": 52,
+      "name": "Zakiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 471,
+    "fields": {
+      "district": 53,
+      "name": "Dinajpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 472,
+    "fields": {
+      "district": 53,
+      "name": "Birampur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 473,
+    "fields": {
+      "district": 53,
+      "name": "Birganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 474,
+    "fields": {
+      "district": 53,
+      "name": "Biral",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 475,
+    "fields": {
+      "district": 53,
+      "name": "Bochaganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 476,
+    "fields": {
+      "district": 53,
+      "name": "Chirirbandar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 477,
+    "fields": {
+      "district": 53,
+      "name": "Fulbari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 478,
+    "fields": {
+      "district": 53,
+      "name": "Ghoraghat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 479,
+    "fields": {
+      "district": 53,
+      "name": "Hakimpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 480,
+    "fields": {
+      "district": 53,
+      "name": "Kaharole",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 481,
+    "fields": {
+      "district": 53,
+      "name": "Khansama",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 482,
+    "fields": {
+      "district": 53,
+      "name": "Nawabganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 483,
+    "fields": {
+      "district": 53,
+      "name": "Parbatipur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 484,
+    "fields": {
+      "district": 54,
+      "name": "Gaibandha Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 485,
+    "fields": {
+      "district": 54,
+      "name": "Fulchhari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 486,
+    "fields": {
+      "district": 54,
+      "name": "Gobindaganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 487,
+    "fields": {
+      "district": 54,
+      "name": "Palashbari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 488,
+    "fields": {
+      "district": 54,
+      "name": "Sadullapur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 489,
+    "fields": {
+      "district": 54,
+      "name": "Saghata",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 490,
+    "fields": {
+      "district": 54,
+      "name": "Sundarganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 491,
+    "fields": {
+      "district": 55,
+      "name": "Kurigram Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 492,
+    "fields": {
+      "district": 55,
+      "name": "Bhurungamari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 493,
+    "fields": {
+      "district": 55,
+      "name": "Char Rajibpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 494,
+    "fields": {
+      "district": 55,
+      "name": "Chilmari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 495,
+    "fields": {
+      "district": 55,
+      "name": "Nageshwari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 496,
+    "fields": {
+      "district": 55,
+      "name": "Phulbari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 497,
+    "fields": {
+      "district": 55,
+      "name": "Rajarhat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 498,
+    "fields": {
+      "district": 55,
+      "name": "Raomari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 499,
+    "fields": {
+      "district": 55,
+      "name": "Ulipur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 500,
+    "fields": {
+      "district": 56,
+      "name": "Lalmonirhat Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 501,
+    "fields": {
+      "district": 56,
+      "name": "Aditmari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 502,
+    "fields": {
+      "district": 56,
+      "name": "Hatibandha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 503,
+    "fields": {
+      "district": 56,
+      "name": "Kaliganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 504,
+    "fields": {
+      "district": 56,
+      "name": "Patgram",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 505,
+    "fields": {
+      "district": 57,
+      "name": "Nilphamari Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 506,
+    "fields": {
+      "district": 57,
+      "name": "Dimla",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 507,
+    "fields": {
+      "district": 57,
+      "name": "Domar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 508,
+    "fields": {
+      "district": 57,
+      "name": "Jaldhaka",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 509,
+    "fields": {
+      "district": 57,
+      "name": "Kishoreganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 510,
+    "fields": {
+      "district": 57,
+      "name": "Saidpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 511,
+    "fields": {
+      "district": 58,
+      "name": "Panchagarh Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 512,
+    "fields": {
+      "district": 58,
+      "name": "Atwari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 513,
+    "fields": {
+      "district": 58,
+      "name": "Boda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 514,
+    "fields": {
+      "district": 58,
+      "name": "Debiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 515,
+    "fields": {
+      "district": 58,
+      "name": "Tetulia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 516,
+    "fields": {
+      "district": 59,
+      "name": "Rangpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 517,
+    "fields": {
+      "district": 59,
+      "name": "Badarganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 518,
+    "fields": {
+      "district": 59,
+      "name": "Gangachara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 519,
+    "fields": {
+      "district": 59,
+      "name": "Kaunia",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 520,
+    "fields": {
+      "district": 59,
+      "name": "Mithapukur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 521,
+    "fields": {
+      "district": 59,
+      "name": "Pirgachha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 522,
+    "fields": {
+      "district": 59,
+      "name": "Pirganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 523,
+    "fields": {
+      "district": 59,
+      "name": "Taraganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 524,
+    "fields": {
+      "district": 60,
+      "name": "Thakurgaon Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 525,
+    "fields": {
+      "district": 60,
+      "name": "Baliadangi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 526,
+    "fields": {
+      "district": 60,
+      "name": "Haripur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 527,
+    "fields": {
+      "district": 60,
+      "name": "Pirganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 528,
+    "fields": {
+      "district": 60,
+      "name": "Ranisankail",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 529,
+    "fields": {
+      "district": 61,
+      "name": "Jamalpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 530,
+    "fields": {
+      "district": 61,
+      "name": "Bakshiganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 531,
+    "fields": {
+      "district": 61,
+      "name": "Dewanganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 532,
+    "fields": {
+      "district": 61,
+      "name": "Islampur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 533,
+    "fields": {
+      "district": 61,
+      "name": "Madarganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 534,
+    "fields": {
+      "district": 61,
+      "name": "Melandaha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 535,
+    "fields": {
+      "district": 61,
+      "name": "Sarishabari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 536,
+    "fields": {
+      "district": 62,
+      "name": "Mymensingh Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 537,
+    "fields": {
+      "district": 62,
+      "name": "Bhaluka",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 538,
+    "fields": {
+      "district": 62,
+      "name": "Dhobaura",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 539,
+    "fields": {
+      "district": 62,
+      "name": "Fulbaria",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 540,
+    "fields": {
+      "district": 62,
+      "name": "Gafargaon",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 541,
+    "fields": {
+      "district": 62,
+      "name": "Gauripur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 542,
+    "fields": {
+      "district": 62,
+      "name": "Haluaghat",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 543,
+    "fields": {
+      "district": 62,
+      "name": "Ishwarganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 544,
+    "fields": {
+      "district": 62,
+      "name": "Muktagachha",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 545,
+    "fields": {
+      "district": 62,
+      "name": "Nandail",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 546,
+    "fields": {
+      "district": 62,
+      "name": "Phulpur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 547,
+    "fields": {
+      "district": 62,
+      "name": "Tara Khanda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 548,
+    "fields": {
+      "district": 62,
+      "name": "Trishal",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 549,
+    "fields": {
+      "district": 63,
+      "name": "Netrokona Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 550,
+    "fields": {
+      "district": 63,
+      "name": "Atpara",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 551,
+    "fields": {
+      "district": 63,
+      "name": "Barhatta",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 552,
+    "fields": {
+      "district": 63,
+      "name": "Durgapur",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 553,
+    "fields": {
+      "district": 63,
+      "name": "Kalmakanda",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 554,
+    "fields": {
+      "district": 63,
+      "name": "Kendua",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 555,
+    "fields": {
+      "district": 63,
+      "name": "Khaliajuri",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 556,
+    "fields": {
+      "district": 63,
+      "name": "Madan",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 557,
+    "fields": {
+      "district": 63,
+      "name": "Mohanganj",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 558,
+    "fields": {
+      "district": 63,
+      "name": "Purbadhala",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 559,
+    "fields": {
+      "district": 64,
+      "name": "Sherpur Sadar",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 560,
+    "fields": {
+      "district": 64,
+      "name": "Jhenaigati",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 561,
+    "fields": {
+      "district": 64,
+      "name": "Nakla",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 562,
+    "fields": {
+      "district": 64,
+      "name": "Nalitabari",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  },
+  {
+    "model": "locations.upazila",
+    "pk": 563,
+    "fields": {
+      "district": 64,
+      "name": "Sreebardi",
+      "bn_name": "",
+      "kind": "upazila",
+      "delivery_zone": "outside_dhaka"
+    }
+  }
+]
