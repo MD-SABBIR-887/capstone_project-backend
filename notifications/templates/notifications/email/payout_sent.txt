@@ -1,0 +1,9 @@
+Hi {{ payout.vendor.store_name }},
+
+We sent you {{ payout.amount }} {{ payout.currency|upper }} for order {{ payout.vendor_order.order.number }}.
+Method: {{ payout.get_method_display }}{% if payout.reference %}
+Reference: {{ payout.reference }}{% endif %}
+
+Earnings: {{ frontend_url }}/vendor/earnings
+
+— The {{ site_name }} team

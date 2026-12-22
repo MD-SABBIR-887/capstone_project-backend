@@ -1,0 +1,1 @@
+Payout of {{ payout.amount }} {{ payout.currency|upper }} sent

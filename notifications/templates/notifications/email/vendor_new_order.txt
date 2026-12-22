@@ -1,0 +1,18 @@
+Hi {{ vendor_order.vendor.store_name }},
+
+You have a new order ({{ vendor_order.get_status_display }}).
+
+Order number: {{ vendor_order.order.number }}
+{% for item in vendor_order.items.all %}  - {{ item.quantity }} × {{ item.display_name }}{% if item.sku_snapshot %} (SKU {{ item.sku_snapshot }}){% endif %}
+{% endfor %}
+Items: {{ vendor_order.subtotal }}
+Shipping: {{ vendor_order.shipping }}
+Commission: {{ vendor_order.commission }}
+Your earning: {{ vendor_order.vendor_earning }}
+
+Ship to: {{ vendor_order.order.shipping_address.full_name }}, {{ vendor_order.order.shipping_address.phone }}
+{{ vendor_order.order.shipping_address.line1 }}, {{ vendor_order.order.shipping_address.area }}, {{ vendor_order.order.shipping_address.upazila }}, {{ vendor_order.order.shipping_address.district }}
+
+Open it in your dashboard: {{ frontend_url }}/vendor/orders/{{ vendor_order.pk }}
+
+— The {{ site_name }} team

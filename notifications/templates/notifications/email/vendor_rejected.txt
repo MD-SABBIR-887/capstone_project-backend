@@ -1,0 +1,9 @@
+Hi,
+
+Sorry, your store "{{ vendor.store_name }}" was not approved.{% if vendor.status_reason %}
+
+Reason: {{ vendor.status_reason }}{% endif %}
+
+If you think this is a mistake, please reply to this email.
+
+— The {{ site_name }} team

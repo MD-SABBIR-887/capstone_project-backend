@@ -1,0 +1,9 @@
+Hi,
+
+Your store "{{ vendor.store_name }}" has been suspended, and its products are hidden from buyers.{% if vendor.status_reason %}
+
+Reason: {{ vendor.status_reason }}{% endif %}
+
+Please reply to this email to resolve it.
+
+— The {{ site_name }} team

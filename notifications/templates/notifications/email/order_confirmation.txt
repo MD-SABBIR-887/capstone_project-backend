@@ -1,0 +1,21 @@
+Hi,
+
+Thank you for your order! Here is a summary.
+
+Order number: {{ order.number }}
+Payment: {{ order.get_payment_method_display }}{% if order.payment_status == "paid" %} (paid){% endif %}
+{% for part in order.vendor_orders.all %}
+From {{ part.vendor.store_name }}:
+{% for item in part.items.all %}  - {{ item.quantity }} × {{ item.display_name }} — {{ item.line_total }}
+{% endfor %}  Shipping: {{ part.shipping }}
+{% endfor %}
+Subtotal: {{ order.subtotal }}{% if order.discount_total %}
+Member savings: {{ order.discount_total }}{% endif %}
+Shipping: {{ order.shipping_total }}
+Total: {{ order.grand_total }} {{ order.currency|upper }}
+
+Delivery to: {{ order.shipping_address.full_name }}, {{ order.shipping_address.line1 }}, {{ order.shipping_address.upazila }}, {{ order.shipping_address.district }}
+
+Track your order: {{ frontend_url }}/orders/{{ order.number }}
+
+— The {{ site_name }} team

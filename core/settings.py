@@ -26,6 +26,20 @@ env = environ.Env(
     DB_PORT=(int, 5432),
     JWT_ACCESS_MINUTES=(int, 15),
     JWT_REFRESH_DAYS=(int, 7),
+    VENDOR_AUTO_APPROVE=(bool, True),
+    PLATFORM_DEFAULT_COMMISSION=(float, 10.0),
+    MEMBERSHIP_GRACE_DAYS=(int, 3),
+    RETURN_WINDOW_DAYS=(int, 7),
+    REDIS_URL=(str, 'redis://localhost:6379/0'),
+    CELERY_TASK_ALWAYS_EAGER=(bool, False),
+    EMAIL_BACKEND=(str, 'django.core.mail.backends.console.EmailBackend'),
+    DEFAULT_FROM_EMAIL=(str, 'Marketplace <no-reply@localhost>'),
+    FRONTEND_URL=(str, 'http://localhost:5173'),
+    GEMINI_API_KEY=(str, ''),
+    GEMINI_MODEL=(str, ''),
+    GEMINI_TIMEOUT_SECONDS=(int, 20),
+    CHATBOT_ENABLED=(bool, True),
+    CHAT_RATE=(str, '20/hour'),
 )
 environ.Env.read_env(BASE_DIR / '.env')
 
@@ -51,7 +65,23 @@ INSTALLED_APPS = [
     'rest_framework',
     'rest_framework_simplejwt',
     'rest_framework_simplejwt.token_blacklist',  # logout + refresh-token rotation
+    # Project apps
+    'locations',
+    'accounts',
+    'vendors',
+    'catalog',
+    'subscriptions',
+    'cart',
+    'orders',
+    'payments',
+    'reviews',
+    'notifications',
+    'dashboard',
+    'ai',
 ]
+
+# Custom user that logs in with email. Must be set before the first migrate.
+AUTH_USER_MODEL = 'accounts.User'
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
@@ -134,6 +164,36 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
+# Marketplace rules
+VENDOR_AUTO_APPROVE = env('VENDOR_AUTO_APPROVE')                  # FR-6: new stores approved at once
+PLATFORM_DEFAULT_COMMISSION = env('PLATFORM_DEFAULT_COMMISSION')  # FR-34: percent, per-vendor override
+MEMBERSHIP_GRACE_DAYS = env('MEMBERSHIP_GRACE_DAYS')              # FR-19: days of benefits after a failed renewal
+RETURN_WINDOW_DAYS = env('RETURN_WINDOW_DAYS')                    # FR-32/FR-35: days after delivery for returns
+
+# Frontend (links in emails)
+FRONTEND_URL = env('FRONTEND_URL').rstrip('/')
+
+# Email (console backend in development: emails are printed in the terminal)
+EMAIL_BACKEND = env('EMAIL_BACKEND')
+DEFAULT_FROM_EMAIL = env('DEFAULT_FROM_EMAIL')
+
+# Celery (background jobs). ALWAYS_EAGER=True runs tasks at once, without Redis — for development.
+CELERY_BROKER_URL = env('REDIS_URL')
+CELERY_TASK_ALWAYS_EAGER = env('CELERY_TASK_ALWAYS_EAGER')
+CELERY_TASK_EAGER_PROPAGATES = False
+CELERY_TASK_ACKS_LATE = True
+CELERY_TIMEZONE = TIME_ZONE
+
+# AI chatbot (Google Gemini API, google-genai SDK) — plan.md 3.11
+GEMINI_API_KEY = env('GEMINI_API_KEY')
+GEMINI_MODEL = env('GEMINI_MODEL')
+GEMINI_TIMEOUT_SECONDS = env('GEMINI_TIMEOUT_SECONDS')
+CHATBOT_ENABLED = env('CHATBOT_ENABLED')
+
+# Uploaded files (avatars, product images)
+MEDIA_URL = 'media/'
+MEDIA_ROOT = BASE_DIR / 'media'
+
 
 # Django REST Framework: every endpoint uses JWT and needs login unless a view says otherwise.
 REST_FRAMEWORK = {
@@ -143,6 +203,12 @@ REST_FRAMEWORK = {
     'DEFAULT_PERMISSION_CLASSES': (
         'rest_framework.permissions.IsAuthenticated',
     ),
+    'DEFAULT_PAGINATION_CLASS': 'core.pagination.StandardPagination',
+    'PAGE_SIZE': 20,
+    # Used by views that set throttle_scope (e.g. the chatbot, FR-53)
+    'DEFAULT_THROTTLE_RATES': {
+        'chat': env('CHAT_RATE'),
+    },
 }
 
 # Simple JWT (https://django-rest-framework-simplejwt.readthedocs.io/)

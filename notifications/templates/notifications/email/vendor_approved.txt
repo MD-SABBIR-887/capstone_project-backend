@@ -1,0 +1,11 @@
+Hi,
+
+Good news: your store "{{ vendor.store_name }}" is approved. You can publish products now.
+
+Next steps:
+  1. Add your first product: {{ frontend_url }}/vendor/products/new
+  2. Connect your payout account, so you can receive money: {{ frontend_url }}/vendor/payouts
+
+Your store page: {{ frontend_url }}/stores/{{ vendor.slug }}
+
+— The {{ site_name }} team

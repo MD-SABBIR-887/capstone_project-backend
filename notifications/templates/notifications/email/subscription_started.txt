@@ -1,0 +1,10 @@
+Hi,
+
+Your {{ plan.name }} membership is active.{% if subscription.status == "trialing" and subscription.trial_end %} Your free trial ends on {{ subscription.trial_end|date:"j M Y" }}.{% endif %}
+
+You now get member prices and can buy members-only products.
+Next billing date: {{ subscription.current_period_end|date:"j M Y" }}
+
+Manage your membership: {{ frontend_url }}/account/subscription
+
+— The {{ site_name }} team

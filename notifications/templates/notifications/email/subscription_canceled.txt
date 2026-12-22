@@ -1,0 +1,7 @@
+Hi,
+
+Your {{ plan.name }} membership has ended, so member prices and members-only products are no longer available.
+
+You can join again at any time: {{ frontend_url }}/membership
+
+— The {{ site_name }} team

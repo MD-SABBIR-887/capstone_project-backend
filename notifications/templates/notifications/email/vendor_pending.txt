@@ -1,0 +1,5 @@
+Hi,
+
+Thank you for opening "{{ vendor.store_name }}". An admin will review your store soon, and we will email you when it is approved.
+
+— The {{ site_name }} team

@@ -215,7 +215,8 @@ The phone must be a Bangladeshi mobile number (`01` + 9 digits).
 ```json
 {
   "id": 3, "store_name": "Rahim Fashion", "slug": "rahim-fashion", "logo": "https://…", "banner": "https://…",
-  "description": "Cotton wear for everyday.", "status": "approved", "shipping_fee": "60.00",
+  "description": "Cotton wear for everyday.", "status": "approved", "status_reason": "",
+  "shipping_fee_inside_dhaka": "60.00", "shipping_fee_sub_dhaka": "100.00", "shipping_fee_outside_dhaka": "120.00",
   "payouts_enabled": false, "commission_rate": "10.00", "rating_avg": "4.60",
   "listing_limit": 20, "active_listings": 8
 }
@@ -223,7 +224,8 @@ The phone must be a Bangladeshi mobile number (`01` + 9 digits).
 
 **`PATCH vendor/store/`** (`multipart/form-data` for images)
 ```json
-{ "store_name": "Rahim Fashion", "description": "…", "shipping_fee": "60.00", "logo": "<file>", "banner": "<file>" }
+{ "store_name": "Rahim Fashion", "description": "…", "logo": "<file>", "banner": "<file>",
+  "shipping_fee_inside_dhaka": "60.00", "shipping_fee_sub_dhaka": "100.00", "shipping_fee_outside_dhaka": "120.00" }
 ```
 
 **`POST vendor/stripe/onboard/`** → no body → `200 { "url": "https://connect.stripe.com/setup/…" }`
@@ -447,7 +449,7 @@ Returns `404` for a members-only product when the buyer is not a member, and `40
   "payment_method": "cod" }      // card | cod
 
 // 201
-{ "order_number": "MV-2026-000123", "grand_total": "860.00", "payment_method": "card",
+{ "order_number": "MV-2026-7K3Q9Z", "grand_total": "860.00", "payment_method": "card",
   "client_secret": "pi_…_secret_…" }   // null for cod
 ```
 The server rebuilds all prices, and re-checks stock and membership (FR-23). With `card`, the frontend confirms the payment with Stripe Elements using `client_secret`. The order becomes `paid` only through the webhook.
@@ -456,7 +458,7 @@ The server rebuilds all prices, and re-checks stock and membership (FR-23). With
 
 **`GET orders/{number}/`**
 ```json
-{ "number": "MV-2026-000123", "created_at": "2026-12-20T10:00:00Z", "status": "paid",
+{ "number": "MV-2026-7K3Q9Z", "created_at": "2026-12-20T10:00:00Z", "status": "paid",
   "shipping_address": { "full_name": "Rahim Uddin", "line1": "…", "city": "Dhaka" },
   "subtotal": "900.00", "discount_total": "100.00", "shipping_total": "60.00", "grand_total": "860.00",
   "is_member_order": true, "payment_method": "card",
@@ -480,7 +482,7 @@ The server rebuilds all prices, and re-checks stock and membership (FR-23). With
 ```
 Returns `400` after the return window has passed.
 
-**`GET orders/track/?number=MV-2026-000123&email=guest@example.com`** → same shape as `GET orders/{number}/` without the address details.
+**`GET orders/track/?number=MV-2026-7K3Q9Z&email=guest@example.com`** → same shape as `GET orders/{number}/` without the address details.
 
 **`GET vendor/orders/{id}/`** → the vendor order with `items`, `shipping_address`, `subtotal`, `shipping`, `commission`, `vendor_earning`, `status` and `tracking_number`.
 
@@ -488,7 +490,8 @@ Returns `400` after the return window has passed.
 ```json
 { "status": "shipped", "tracking_number": "SA123456" }
 ```
-Only allowed moves: `paid → processing → shipped → delivered`, or `paid/processing → cancelled`. Others return `400`.
+Only allowed moves: `paid/confirmed → processing → shipped → delivered`, or `paid/confirmed/processing → cancelled`
+(`confirmed` = cash-on-delivery order). Others return `400`. Each change is saved in the status timeline.
 `completed` is set by the system after the return window.
 
 ---
@@ -520,7 +523,7 @@ Both return `200 {}` quickly, or `400` when the signature is wrong.
 **`GET vendor/earnings/`**
 ```json
 { "pending": "5400.00", "paid_out": "23100.00", "on_hold_reason": null,
-  "payouts": [ { "id": 12, "vendor_order_id": 31, "order_number": "MV-2026-000123", "amount": "740.00",
+  "payouts": [ { "id": 12, "vendor_order_id": 31, "order_number": "MV-2026-7K3Q9Z", "amount": "740.00",
                  "status": "paid", "stripe_transfer_id": "tr_…", "created_at": "2027-01-05T00:00:00Z" } ] }
 ```
 `on_hold_reason` is, for example, `"Connect your payout account."` when `payouts_enabled` is false.
@@ -592,20 +595,28 @@ Allowed once per vendor order, after `delivered`.
 
 **`GET vendor/stats/?period=30d`** (`7d` | `30d` | `90d` | `all`)
 ```json
-{ "sales_total": "48200.00", "order_count": 64, "orders_to_ship": 5,
-  "low_stock": [ { "id": 42, "title": "Cotton T-shirt (Blue)", "stock": 2 } ],
-  "earnings": { "pending": "5400.00", "paid_out": "23100.00" },
-  "top_products": [ { "id": 42, "title": "Cotton T-shirt (Blue)", "sold": 31 } ],
-  "sales_by_day": [ { "date": "2026-12-19", "total": "1800.00" } ] }
+{ "period": "30d", "sales_total": "48200.00", "order_count": 64, "orders_to_ship": 5,
+  "earnings": { "pending": "5400.00", "paid_out": "23100.00" }, "payouts_enabled": true,
+  "low_stock": [ { "product_id": 42, "title": "Cotton T-shirt (Blue)", "variant": "M", "stock": 2 } ],
+  "top_products": [ { "product_id": 42, "title": "Cotton T-shirt (Blue)", "sold": 31, "revenue": "12400.00" } ],
+  "sales_by_day": [ { "date": "2026-12-19", "total": "1800.00", "orders": 3 } ],
+  "rating_avg": "4.60", "review_count": 52 }
 ```
+Access: an approved vendor (`403` otherwise). A bad `period` returns `400`. Low stock = 5 or fewer.
 
-**`GET admin/reports/?from=2026-12-01&to=2026-12-31`**
+**`GET admin/reports/?from=2026-12-01&to=2026-12-31`** (default: the last 30 days)
 ```json
-{ "gmv": "1250000.00", "commission_earned": "125000.00", "orders": 2140, "refunds_total": "18000.00",
-  "active_subscribers": 312, "new_vendors": 41, "vendors_pending": 3 }
+{ "from": "2026-12-01", "to": "2026-12-31",
+  "gmv": "1250000.00", "orders": 2140, "member_orders": 610, "commission_earned": "125000.00",
+  "refunds_total": "18000.00", "active_subscribers": 312, "new_vendors": 41, "vendors_pending": 3,
+  "payouts_pending": "54000.00" }
 ```
 
-**`GET admin/reports/listings/?status=open`** → paginated: `id`, `product`, `reason`, `details`, `reporter_email`, `status`, `created_at`.
+**`GET admin/reports/listings/?status=open`** → paginated:
+```json
+{ "id": 8, "product": { "id": 42, "slug": "cotton-tshirt-blue", "title": "…", "store": "Rahim Fashion", "status": "published" },
+  "reason": "counterfeit", "details": "…", "reporter_email": "karim@example.com", "status": "open", "admin_note": "", "created_at": "…" }
+```
 
 ---
 
@@ -638,14 +649,5 @@ No personal data goes to Gemini (FR-52). Products come only from `visible_to(use
 
 ## Endpoints that need models not yet in plan.md section 6
 
-These endpoints rely on the gaps listed at the end of [README.md](README.md):
-
-| Endpoint | Needs |
-|---|---|
-| `POST checkout/` (guest, `cod`) | `Order.email`, nullable `Order.customer`, `payment_method` |
-| `GET/PATCH vendor/store/` (`shipping_fee`) | `Vendor.shipping_fee` |
-| `POST products/{slug}/report/`, `GET admin/reports/listings/` | `ProductReport` model |
-| `POST orders/{number}/cancel/`, `.../return/` | A `ReturnRequest` model (or status + reason fields on `VendorOrder`) |
-| `GET orders/{number}/` (`timeline`) | A `VendorOrderStatusLog` model (status, time) |
-| `GET plans/` (`benefits`) | `SubscriptionPlan.benefits` (`JSONField`) |
-| `POST cart/merge/`, `X-Cart-Token` | `Cart.token` (UUID) instead of `session_key` |
+None left. Every model these endpoints need is now built: `Order.email`, `payment_method`, `ProductReport`,
+`ReturnRequest`, `VendorOrderStatusLog`, `SubscriptionPlan.benefits` and `Cart.token`. See [README.md](README.md).

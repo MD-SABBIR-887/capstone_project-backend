@@ -1,0 +1,14 @@
+Hi,
+
+Your items from {{ vendor_order.vendor.store_name }} (order {{ order.number }}) are now: {{ status }}.
+{% if vendor_order.status == "shipped" and vendor_order.tracking_number %}
+Courier: {{ vendor_order.courier_name|default:"—" }}
+Tracking number: {{ vendor_order.tracking_number }}
+{% endif %}{% if vendor_order.status == "cancelled" and vendor_order.cancel_reason %}
+Reason: {{ vendor_order.cancel_reason }}
+{% endif %}{% if vendor_order.status == "delivered" %}
+We hope you like it! You can review the product and the seller from your order page.
+{% endif %}
+Order details: {{ frontend_url }}/orders/{{ order.number }}
+
+— The {{ site_name }} team

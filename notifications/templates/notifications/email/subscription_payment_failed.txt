@@ -1,0 +1,8 @@
+Hi,
+
+We could not take the payment for your {{ plan.name }} membership.
+Your member benefits continue until {{ subscription.grace_ends_at|date:"j M Y" }}. Please update your card before then:
+
+{{ frontend_url }}/account/subscription
+
+— The {{ site_name }} team
