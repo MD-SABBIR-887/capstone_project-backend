@@ -1,7 +1,18 @@
 # API Reference — App by App
 
-> **Status: planned, not built yet.** Based on [../plan.md](../plan.md) (sections 3, 7 and 8) and the models in
-> [README.md](README.md). Update this file as each endpoint is built.
+> **Status: built (2026-12-22), updated 2026-12-24.** All 90 endpoints below are implemented (each app has `urls.py`,
+> `views.py` and, where needed, `serializers.py` / `services.py`) and pass an end-to-end test on PostgreSQL with Stripe mocked.
+> 2026-12-24: used products (`condition`, `condition_note`, `?condition=` filter, FR-56) and admin-only commission
+> (`vendor/terms/`, `admin/settings/`, `admin/vendors/{id}/commission/`; no fixed rate, 0% allowed, FR-34).
+> Admin pages: `PATCH admin/reports/listings/{id}/` (dismiss / reopen / hide listing), `is_staff` on the user.
+> Based on [../plan.md](../plan.md) (sections 3, 7 and 8) and the models in [README.md](README.md).
+>
+> Small additions to the shapes below: `auth/me/` also returns `email_verified`; cart responses add `delivery_zone`
+> and `item_count` (shipping is estimated from `?zone=` or the default address, else `outside_dhaka`);
+> `checkout/` adds `status`; order details add `payment_status`, `can_cancel`, `can_request_return`;
+> `vendor/orders/{id}/` adds `allowed_next`. Extra route: `POST auth/verify/` checks an access token.
+> If the cart changed since the customer last saw it (stock, price, membership), `checkout/` answers `400` with
+> `warnings` and nothing is charged.
 
 ## Conventions
 
@@ -160,7 +171,7 @@ Picking a result fills all three address dropdowns at once.
 {
   "id": 7, "email": "rahim@example.com", "first_name": "Rahim", "last_name": "Uddin",
   "phone": "01700000000", "avatar": "https://…/avatars/7.jpg",
-  "is_vendor": true, "vendor_slug": "rahim-fashion",
+  "is_vendor": true, "vendor_slug": "rahim-fashion", "is_staff": false,
   "is_member": true, "membership_ends": "2027-01-20T00:00:00Z"
 }
 ```
@@ -192,6 +203,7 @@ The phone must be a Bangladeshi mobile number (`01` + 9 digits).
 
 | Method | Path | Access | Purpose |
 |---|---|---|---|
+| GET | `vendor/terms/` | User | What a new store gets now: commission rate, listing limit, return window |
 | POST | `vendor/apply/` | User | Open a store (approved at once unless manual approval is on) |
 | GET | `vendor/store/` | Vendor | My store settings and status |
 | PATCH | `vendor/store/` | Vendor | Edit the store |
@@ -202,6 +214,13 @@ The phone must be a Bangladeshi mobile number (`01` + 9 digits).
 | POST | `admin/vendors/{id}/approve/` | Admin | Approve a store |
 | POST | `admin/vendors/{id}/reject/` | Admin | Reject a store |
 | POST | `admin/vendors/{id}/suspend/` | Admin | Suspend a store (hides its products) |
+| PATCH | `admin/vendors/{id}/commission/` | Admin | Give a store its own commission rate (0 allowed), or `null` = platform rate |
+| GET | `admin/settings/` | Admin | Marketplace settings (platform commission rate) |
+| PATCH | `admin/settings/` | Admin | Change the platform commission rate (0–100, 0 allowed) |
+
+**Commission (FR-34): only the admin sets it; there is no fixed rate in the code.** The platform rate starts at `0.00`
+until the admin changes it. A store with its own rate uses that rate, even `0.00`. Each vendor order freezes the rate
+at checkout (`commission_rate` on the vendor order), so later changes only affect new orders.
 
 **`POST vendor/apply/`** (`multipart/form-data` if a logo is sent)
 ```json
@@ -217,15 +236,22 @@ The phone must be a Bangladeshi mobile number (`01` + 9 digits).
   "id": 3, "store_name": "Rahim Fashion", "slug": "rahim-fashion", "logo": "https://…", "banner": "https://…",
   "description": "Cotton wear for everyday.", "status": "approved", "status_reason": "",
   "shipping_fee_inside_dhaka": "60.00", "shipping_fee_sub_dhaka": "100.00", "shipping_fee_outside_dhaka": "120.00",
-  "payouts_enabled": false, "commission_rate": "10.00", "rating_avg": "4.60",
+  "payouts_enabled": false, "commission_rate": "8.00", "commission_source": "platform", "rating_avg": "4.60",
   "listing_limit": 20, "active_listings": 8
 }
 ```
+`commission_rate` is the rate that applies now (read-only for the seller). `commission_source` is `"store"` when the
+admin gave this store its own rate, else `"platform"`.
 
-**`PATCH vendor/store/`** (`multipart/form-data` for images)
+**`PATCH vendor/store/`** (`multipart/form-data` for images) — `commission_rate` cannot be changed here (it is ignored).
 ```json
 { "store_name": "Rahim Fashion", "description": "…", "logo": "<file>", "banner": "<file>",
   "shipping_fee_inside_dhaka": "60.00", "shipping_fee_sub_dhaka": "100.00", "shipping_fee_outside_dhaka": "120.00" }
+```
+
+**`GET vendor/terms/`**
+```json
+{ "commission_rate": "8.00", "listing_limit": 20, "orders_to_unlock": 3, "return_window_days": 7, "auto_approve": true }
 ```
 
 **`POST vendor/stripe/onboard/`** → no body → `200 { "url": "https://connect.stripe.com/setup/…" }`
@@ -239,7 +265,23 @@ The phone must be a Bangladeshi mobile number (`01` + 9 digits).
 ```
 The store's products come from `GET products/?vendor=rahim-fashion` and its reviews from `GET stores/{slug}/reviews/`.
 
-**`GET admin/vendors/?status=pending`** → paginated list of stores with `id`, `store_name`, `owner_email`, `status`, `created_at`.
+**`GET admin/vendors/?status=pending`** → paginated list of stores with `id`, `store_name`, `owner_email`, `status`,
+`commission_rate` (the store's own rate or `null`), `effective_commission_rate`, `created_at`.
+
+**`PATCH admin/vendors/{id}/commission/`**
+```json
+{ "commission_rate": "0" }      // 0% for this store
+{ "commission_rate": "5.50" }   // its own 5.5%
+{ "commission_rate": null }     // back to the platform rate
+```
+→ `200` with the store as in the admin list. Values must be 0–100 (`400` otherwise).
+
+**`GET / PATCH admin/settings/`**
+```json
+{ "default_commission_rate": "8.00", "updated_at": "2026-12-24T10:00:00Z" }
+```
+PATCH `{ "default_commission_rate": "0" }` turns commission off for every store without its own rate.
+Also editable in the Django admin (Marketplace settings, and the Commission column of Vendors).
 
 **`POST admin/vendors/{id}/reject/`** and **`.../suspend/`** → request `{ "reason": "Fake products reported." }` (optional) → `200` with the new `status`. `approve/` needs no body.
 
@@ -285,6 +327,7 @@ Categories are managed in the Django admin (FR-13), so there are no category wri
 | `min_price`, `max_price` | `200`, `800` | Uses the price this user would pay |
 | `min_rating` | `4` | |
 | `members_only` | `true` | Members only; ignored for non-members |
+| `condition` | `used` | `new`, `used` (any second-hand grade) or one grade: `like_new`, `good`, `fair` (FR-56) |
 | `ordering` | `-created_at`, `price`, `-price`, `-popularity` | |
 | `page`, `page_size` | `1`, `20` | |
 
@@ -292,7 +335,7 @@ Categories are managed in the Django admin (FR-13), so there are no category wri
 // 200 — each item in "results"
 { "id": 42, "slug": "cotton-tshirt-blue", "title": "Cotton T-shirt (Blue)",
   "image": "https://…/42-1.jpg", "price": "450.00", "member_price": "400.00", "your_price": "400.00",
-  "visibility": "public", "rating_avg": "4.50", "review_count": 12, "in_stock": true,
+  "visibility": "public", "condition": "new", "rating_avg": "4.50", "review_count": 12, "in_stock": true,
   "store": { "name": "Rahim Fashion", "slug": "rahim-fashion" } }
 ```
 `your_price` is what the current user pays (plan.md "Price rule"). Non-members never see `members_only` products.
@@ -302,6 +345,7 @@ Categories are managed in the Django admin (FR-13), so there are no category wri
 { "id": 42, "slug": "cotton-tshirt-blue", "title": "Cotton T-shirt (Blue)", "description": "…",
   "category": { "name": "T-shirts", "slug": "t-shirts" },
   "price": "450.00", "member_price": "400.00", "your_price": "400.00", "visibility": "public",
+  "condition": "new", "condition_note": "",
   "stock": 25, "sku": "RF-TS-01", "rating_avg": "4.50", "review_count": 12,
   "images": [ { "id": 1, "image": "https://…", "position": 0 } ],
   "variants": [ { "id": 9, "name": "M", "price": "450.00", "member_price": "400.00", "your_price": "400.00", "stock": 10 } ],
@@ -319,10 +363,14 @@ Categories are managed in the Django admin (FR-13), so there are no category wri
 // request — required: title, price, stock, category (plan.md 3.12)
 { "title": "Cotton T-shirt (Blue)", "description": "100% cotton.", "category": 4,
   "price": "450.00", "member_price": "400.00", "stock": 25, "sku": "RF-TS-01",
+  "condition": "new", "condition_note": "",
   "visibility": "public", "status": "published" }
 // 201 / 200: the product as in GET vendor/products/{id}/
 ```
 Returns `400` when the store is not `approved` and `status` is `published`, or when the new-seller listing limit is reached.
+
+**Used products (FR-56):** `condition` is `new` (default), `like_new`, `good` or `fair`. `condition_note` (up to 255
+characters) describes wear for used items; it is emptied for `new`. Example: `{ "condition": "good", "condition_note": "Small fade on one sleeve." }`.
 
 **`POST vendor/products/{id}/variants/`**
 ```json
@@ -333,7 +381,7 @@ Returns `400` when the store is not `approved` and `status` is `published`, or w
 
 **`PATCH vendor/products/{id}/images/{image_id}/`** → `{ "position": 2 }`
 
-**`POST vendor/products/import/`** (`multipart/form-data`) → field `file` (CSV with columns `title, description, category_slug, price, member_price, stock, sku, visibility, status`)
+**`POST vendor/products/import/`** (`multipart/form-data`) → field `file` (CSV with columns `title, description, category_slug, price, member_price, stock, sku, visibility, status, condition, condition_note`; the last two are optional, empty = new)
 ```json
 // 200
 { "created": 18, "updated": 2, "errors": [ { "row": 7, "error": "Unknown category 'shoes'." } ] }
@@ -465,7 +513,7 @@ The server rebuilds all prices, and re-checks stock and membership (FR-23). With
   "vendor_orders": [
     { "id": 31, "store": { "name": "Rahim Fashion", "slug": "rahim-fashion" }, "status": "shipped",
       "tracking_number": "SA123456", "can_review_seller": false,
-      "items": [ { "id": 77, "title_snapshot": "Cotton T-shirt (Blue) — M", "unit_price": "400.00",
+      "items": [ { "id": 77, "title_snapshot": "Cotton T-shirt (Blue) — M", "condition": "new", "unit_price": "400.00",
                    "member_discount": "50.00", "quantity": 2, "line_total": "800.00", "product_slug": "cotton-tshirt-blue",
                    "can_review": false } ],
       "timeline": [ { "status": "paid", "at": "2026-12-20T10:01:00Z" }, { "status": "shipped", "at": "2026-12-21T09:00:00Z" } ] } ] }
@@ -592,6 +640,7 @@ Allowed once per vendor order, after `delivered`.
 | GET | `vendor/stats/` | Vendor | Vendor dashboard numbers (FR-41) |
 | GET | `admin/reports/` | Admin | Platform report (FR-42) |
 | GET | `admin/reports/listings/` | Admin | Reported listings to review |
+| PATCH | `admin/reports/listings/{id}/` | Admin | Close, reopen or act on a report |
 
 **`GET vendor/stats/?period=30d`** (`7d` | `30d` | `90d` | `all`)
 ```json
@@ -614,9 +663,18 @@ Access: an approved vendor (`403` otherwise). A bad `period` returns `400`. Low 
 
 **`GET admin/reports/listings/?status=open`** → paginated:
 ```json
-{ "id": 8, "product": { "id": 42, "slug": "cotton-tshirt-blue", "title": "…", "store": "Rahim Fashion", "status": "published" },
+{ "id": 8, "product": { "id": 42, "slug": "cotton-tshirt-blue", "title": "…", "status": "published", "condition": "new",
+                        "store": "Rahim Fashion", "store_slug": "rahim-fashion", "vendor_id": 3, "vendor_status": "approved" },
   "reason": "counterfeit", "details": "…", "reporter_email": "karim@example.com", "status": "open", "admin_note": "", "created_at": "…" }
 ```
+
+**`PATCH admin/reports/listings/{id}/`** — all fields optional:
+```json
+{ "status": "dismissed", "admin_note": "Seller showed proof" }   // status: open | actioned | dismissed
+{ "hide_product": true }   // archives the listing and marks every open report on it "actioned"
+// 200 → the report, same shape as above; bad status → 400; non-admin → 403
+```
+To suspend the store behind a report, call `POST admin/vendors/{vendor_id}/suspend/` and then set the report to `actioned`.
 
 ---
 

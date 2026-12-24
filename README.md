@@ -7,6 +7,15 @@
 >
 > Note: `core` is the Django project package (settings, urls), and it also holds the shared `core/models.py`.
 
+**Run the backend** (from this `backend/` folder, with the virtual environment active):
+
+```powershell
+myvenv\Scripts\activate
+python manage.py migrate          # needs the DB_* settings in .env to match a real PostgreSQL user and database
+python manage.py runserver        # http://127.0.0.1:8000/api/v1/
+python manage.py seed_demo        # optional, development only: sample categories, 2 plans, 7 stores, 17 products (3 used)
+```
+
 Conventions for every model:
 - Money is a `DecimalField(max_digits=10, decimal_places=2)`. Never use `FloatField`.
 - Every model inherits `core.TimeStampedModel`, so it has `created_at` and `updated_at`.
@@ -177,16 +186,29 @@ A user's store, its approval status and its Stripe Connect account.
 | `approved_at` | `DateTimeField` NULL | Set the first time the store is approved |
 | `stripe_account_id` | `CharField(blank=True)` | Stripe Express account |
 | `payouts_enabled` | `BooleanField(default=False)` | Payouts are held until this is `True` |
-| `commission_rate` | `DecimalField(5,2)` NULL | Percent, 0–100. Empty = `PLATFORM_DEFAULT_COMMISSION` (FR-34) |
+| `commission_rate` | `DecimalField(5,2)` NULL | **Admin only.** Percent, 0–100; `0` = no commission. Empty = the platform rate in `MarketplaceSettings` (FR-34) |
 | `shipping_fee_inside_dhaka` | `DecimalField` default `60.00` | Fee per delivery zone (FR-24, plan.md 3.14) |
 | `shipping_fee_sub_dhaka` | `DecimalField` default `100.00` | |
 | `shipping_fee_outside_dhaka` | `DecimalField` default `120.00` | |
 | `rating_avg` | `DecimalField(3,2)` | Cached from seller reviews (FR-39, FR-55) |
 | `review_count` | `PositiveIntegerField` | Cached |
 
-Helpers: `is_approved`, `can_receive_payouts`, `effective_commission_rate`, `shipping_fee_for(zone)`,
-and `approve()`, `reject(reason)`, `suspend(reason)` (also available as admin actions).
+Helpers: `is_approved`, `can_receive_payouts`, `effective_commission_rate` (own rate, else the platform rate),
+`has_own_commission`, `shipping_fee_for(zone)`, and `approve()`, `reject(reason)`, `suspend(reason)` (also admin
+actions, together with "Set 0% commission" and "Use the platform commission rate").
 A `suspended` vendor's products are hidden from everyone (FR-9).
+
+### `MarketplaceSettings`
+
+One row (`pk=1`, `MarketplaceSettings.load()`), edited by the admin only: Django admin → *Marketplace settings*,
+or `GET/PATCH admin/settings/`. It cannot be deleted.
+
+| Field | Type | Notes |
+|---|---|---|
+| `default_commission_rate` | `DecimalField(5,2)` 0–100, default `0.00` | The platform rate for stores without their own rate. `0` = no commission |
+
+There is **no commission setting in `.env` or the code** (the old `PLATFORM_DEFAULT_COMMISSION=10` was removed).
+`VendorOrder.commission_rate` freezes the rate at checkout, so a change applies to new orders only.
 
 ---
 
@@ -219,6 +241,8 @@ Categories, products, variants and images, plus the visibility rule.
 | `member_price` | `DecimalField` NULL | Optional; DB check: `member_price <= price` |
 | `stock` | `PositiveIntegerField` | Used when the product has no variants |
 | `sku` | `CharField(blank=True)` | Unique per vendor when set |
+| `condition` | choices `new` / `like_new` / `good` / `fair` | Default `new`. The three used grades show as "Used – like new / good / fair" (FR-56). `is_used` helper |
+| `condition_note` | `CharField(255, blank=True)` | Used items: wear, marks, missing parts. Emptied on save when `condition = new` |
 | `visibility` | choices `public` / `members_only` | |
 | `status` | choices `draft` / `published` / `archived` | Default `draft` |
 | `published_at` | `DateTimeField` NULL | Set the first time it is published |
@@ -402,7 +426,7 @@ confirm; moves every vendor part to `paid` or `confirmed`), `refresh_status()` (
 | `status` | choices (see below) | FR-28 |
 | `subtotal`, `discount_total` | `DecimalField` | This vendor's items |
 | `shipping` | `DecimalField` | `vendor.shipping_fee_for(zone)` |
-| `commission_rate` | `DecimalField(5,2)` | Frozen `vendor.effective_commission_rate` |
+| `commission_rate` | `DecimalField(5,2)` | Frozen `vendor.effective_commission_rate` at checkout (may be 0) |
 | `commission` | `DecimalField` | `subtotal × rate / 100`; not charged on shipping |
 | `vendor_earning` | `DecimalField` | `subtotal + shipping − commission` (FR-35) |
 | `courier_name`, `tracking_number` | `CharField(blank=True)` | |
@@ -430,6 +454,7 @@ pending_payment ─► paid (card) ─┐
 | `vendor_order` | `ForeignKey(VendorOrder, CASCADE, related_name="items")` | |
 | `product`, `variant` | `ForeignKey(SET_NULL)` NULL | Kept if the product is deleted |
 | `title_snapshot`, `variant_name_snapshot`, `sku_snapshot` | `CharField` | At purchase time (FR-30) |
+| `condition_snapshot` | `CharField` default `new` | The product's condition at purchase (new or a used grade, FR-56) |
 | `regular_price` | `DecimalField` | Normal unit price |
 | `unit_price` | `DecimalField` | Price actually charged |
 | `member_discount` | `DecimalField` | Auto: `regular_price − unit_price` |
@@ -604,8 +629,9 @@ has `<name>_subject.txt` and `<name>.txt`. The HTML version is made from the tex
 [notifications/emails.py](notifications/emails.py). Email verification and password reset will come from the
 accounts API.
 
-**Celery:** the app is in [core/celery_app.py](core/celery_app.py). It is not named `celery.py`, because
-`manage.py` sits in `core/`, and that file would hide the real `celery` package.
+**Celery:** the app is in [core/celery_app.py](core/celery_app.py). (It was named so while `manage.py` sat in
+`core/`, where a `core/celery.py` hid the real `celery` package. `manage.py` is now in `backend/`, so the name no
+longer matters, but it stays as is.)
 - **Development:** `CELERY_TASK_ALWAYS_EAGER=True` runs tasks at once, with no Redis. Emails are printed in the
   terminal (console backend).
 - **Production:** run a worker with `celery -A core worker -l info` (on Windows add `-P solo`).

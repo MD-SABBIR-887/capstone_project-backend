@@ -277,6 +277,7 @@ class OrderItem(TimeStampedModel):
     title_snapshot = models.CharField(max_length=200)
     variant_name_snapshot = models.CharField(max_length=100, blank=True)
     sku_snapshot = models.CharField(max_length=64, blank=True)
+    condition_snapshot = models.CharField(max_length=20, default="new", help_text="catalog.Product.Condition at purchase")
 
     regular_price = models.DecimalField(**MONEY, help_text="Normal price per unit at purchase time")
     unit_price = models.DecimalField(**MONEY, help_text="Price actually charged per unit")

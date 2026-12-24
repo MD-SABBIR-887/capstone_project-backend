@@ -15,6 +15,46 @@ def default_vendor_status():
     return Vendor.Status.APPROVED if settings.VENDOR_AUTO_APPROVE else Vendor.Status.PENDING
 
 
+PERCENT = dict(
+    max_digits=5,
+    decimal_places=2,
+    validators=[MinValueValidator(Decimal("0")), MaxValueValidator(Decimal("100"))],
+)
+
+
+class MarketplaceSettings(TimeStampedModel):
+    """Platform-wide settings only the admin changes (one row, pk=1). Edited in the Django admin or admin/settings/.
+
+    There is no fixed commission in the code: the admin sets the platform rate here (0% allowed), and can give a
+    store its own rate on the Vendor (FR-34).
+    """
+
+    default_commission_rate = models.DecimalField(
+        **PERCENT,
+        default=Decimal("0.00"),
+        help_text="Percent of item sales kept by the platform for stores without their own rate. 0 = no commission.",
+    )
+
+    class Meta:
+        verbose_name = "marketplace settings"
+        verbose_name_plural = "marketplace settings"
+
+    def __str__(self):
+        return "Marketplace settings"
+
+    def save(self, *args, **kwargs):
+        self.pk = 1  # always the same single row
+        super().save(*args, **kwargs)
+
+    def delete(self, *args, **kwargs):
+        pass  # the settings row is never deleted
+
+    @classmethod
+    def load(cls):
+        obj, _ = cls.objects.get_or_create(pk=1)
+        return obj
+
+
 class Vendor(TimeStampedModel):
     """A user's store. One user can own at most one store."""
 
@@ -42,14 +82,12 @@ class Vendor(TimeStampedModel):
     stripe_account_id = models.CharField(max_length=255, blank=True)
     payouts_enabled = models.BooleanField(default=False)
 
-    # Commission (FR-34): empty = use the platform default
+    # Commission (FR-34): set by the admin only. Empty = the platform rate in MarketplaceSettings; 0 = no commission.
     commission_rate = models.DecimalField(
-        max_digits=5,
-        decimal_places=2,
+        **PERCENT,
         null=True,
         blank=True,
-        validators=[MinValueValidator(Decimal("0")), MaxValueValidator(Decimal("100"))],
-        help_text="Percent. Leave empty to use the platform default.",
+        help_text="Admin only. Percent for this store. Empty = the platform rate; 0 = no commission.",
     )
 
     # Shipping fee per delivery zone (FR-24, plan.md 3.14). Zones come from locations.Upazila.delivery_zone.
@@ -93,10 +131,14 @@ class Vendor(TimeStampedModel):
 
     @property
     def effective_commission_rate(self):
-        """Percent the platform keeps from this vendor's sales."""
+        """Percent the platform keeps from this vendor's item sales: the store's own rate, else the admin's platform rate."""
         if self.commission_rate is not None:
             return self.commission_rate
-        return Decimal(str(settings.PLATFORM_DEFAULT_COMMISSION))
+        return MarketplaceSettings.load().default_commission_rate
+
+    @property
+    def has_own_commission(self):
+        return self.commission_rate is not None
 
     def shipping_fee_for(self, zone):
         """Shipping fee for a locations.Upazila.DeliveryZone value."""

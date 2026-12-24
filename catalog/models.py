@@ -104,6 +104,16 @@ class Product(TimeStampedModel):
         PUBLIC = "public", "Public"
         MEMBERS_ONLY = "members_only", "Members only"
 
+    class Condition(models.TextChoices):
+        """New or second-hand (FR-56). The three used grades are what buyers expect to see."""
+
+        NEW = "new", "New"
+        LIKE_NEW = "like_new", "Used – like new"
+        GOOD = "good", "Used – good"
+        FAIR = "fair", "Used – fair"
+
+    USED_CONDITIONS = (Condition.LIKE_NEW, Condition.GOOD, Condition.FAIR)
+
     vendor = models.ForeignKey("vendors.Vendor", on_delete=models.CASCADE, related_name="products")
     category = models.ForeignKey(Category, on_delete=models.PROTECT, related_name="products")
 
@@ -115,6 +125,11 @@ class Product(TimeStampedModel):
     member_price = models.DecimalField(**MONEY, null=True, blank=True, help_text="Optional price for members")
     stock = models.PositiveIntegerField(default=0, help_text="Used when the product has no variants")
     sku = models.CharField("SKU", max_length=64, blank=True)
+
+    condition = models.CharField(max_length=20, choices=Condition.choices, default=Condition.NEW, db_index=True)
+    condition_note = models.CharField(
+        max_length=255, blank=True, help_text="Used items: what the buyer should know (wear, marks, missing parts)"
+    )
 
     visibility = models.CharField(max_length=20, choices=Visibility.choices, default=Visibility.PUBLIC)
     status = models.CharField(max_length=20, choices=Status.choices, default=Status.DRAFT)
@@ -161,11 +176,17 @@ class Product(TimeStampedModel):
     def save(self, *args, **kwargs):
         if not self.slug:
             self.slug = unique_slug(Product, self.title, self.pk, 220)
+        if self.condition == self.Condition.NEW:
+            self.condition_note = ""  # the note only describes used items
         if self.status == self.Status.PUBLISHED and self.published_at is None:
             self.published_at = timezone.now()
         super().save(*args, **kwargs)
 
     # ---------- Helpers ----------
+    @property
+    def is_used(self):
+        return self.condition in self.USED_CONDITIONS
+
     @property
     def has_variants(self):
         return self.variants.filter(is_active=True).exists()

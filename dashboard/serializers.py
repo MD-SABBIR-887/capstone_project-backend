@@ -13,4 +13,16 @@ class ProductReportSerializer(serializers.ModelSerializer):
 
     def get_product(self, obj):
         p = obj.product
-        return {"id": p.id, "slug": p.slug, "title": p.title, "store": p.vendor.store_name, "status": p.status}
+        return {
+            "id": p.id, "slug": p.slug, "title": p.title, "status": p.status, "condition": p.condition,
+            "store": p.vendor.store_name, "store_slug": p.vendor.slug, "vendor_id": p.vendor_id,
+            "vendor_status": p.vendor.status,
+        }
+
+
+class ReportUpdateSerializer(serializers.Serializer):
+    """PATCH admin/reports/listings/{id}/ — close a report, optionally hiding the listing."""
+
+    status = serializers.ChoiceField(choices=ProductReport.Status.choices, required=False)
+    admin_note = serializers.CharField(max_length=2000, required=False, allow_blank=True)
+    hide_product = serializers.BooleanField(required=False, default=False)

@@ -20,6 +20,7 @@ class User(AbstractUser):
 
     username = None  # email is the login field
     email = models.EmailField("email address", unique=True)
+    email_verified = models.BooleanField(default=False, help_text="Set by the verification link (FR-1)")
     phone = models.CharField(max_length=11, blank=True, validators=[bd_phone_validator])
     avatar = models.ImageField(upload_to="avatars/", blank=True)
     stripe_customer_id = models.CharField(max_length=255, blank=True)

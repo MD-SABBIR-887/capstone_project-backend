@@ -27,7 +27,6 @@ env = environ.Env(
     JWT_ACCESS_MINUTES=(int, 15),
     JWT_REFRESH_DAYS=(int, 7),
     VENDOR_AUTO_APPROVE=(bool, True),
-    PLATFORM_DEFAULT_COMMISSION=(float, 10.0),
     MEMBERSHIP_GRACE_DAYS=(int, 3),
     RETURN_WINDOW_DAYS=(int, 7),
     REDIS_URL=(str, 'redis://localhost:6379/0'),
@@ -40,6 +39,14 @@ env = environ.Env(
     GEMINI_TIMEOUT_SECONDS=(int, 20),
     CHATBOT_ENABLED=(bool, True),
     CHAT_RATE=(str, '20/hour'),
+    AUTH_RATE=(str, '10/minute'),
+    STRIPE_SECRET_KEY=(str, ''),
+    STRIPE_WEBHOOK_SECRET=(str, ''),
+    STRIPE_CONNECT_WEBHOOK_SECRET=(str, ''),
+    GOOGLE_CLIENT_ID=(str, ''),
+    NEW_SELLER_LISTING_LIMIT=(int, 20),
+    NEW_SELLER_ORDERS_TO_UNLOCK=(int, 3),
+    EMAIL_VERIFY_DAYS=(int, 3),
 )
 environ.Env.read_env(BASE_DIR / '.env')
 
@@ -62,6 +69,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     # Third-party
+    'corsheaders',
     'rest_framework',
     'rest_framework_simplejwt',
     'rest_framework_simplejwt.token_blacklist',  # logout + refresh-token rotation
@@ -84,6 +92,7 @@ INSTALLED_APPS = [
 AUTH_USER_MODEL = 'accounts.User'
 
 MIDDLEWARE = [
+    'corsheaders.middleware.CorsMiddleware',  # must be above CommonMiddleware
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
@@ -166,12 +175,30 @@ STATIC_URL = 'static/'
 
 # Marketplace rules
 VENDOR_AUTO_APPROVE = env('VENDOR_AUTO_APPROVE')                  # FR-6: new stores approved at once
-PLATFORM_DEFAULT_COMMISSION = env('PLATFORM_DEFAULT_COMMISSION')  # FR-34: percent, per-vendor override
+# FR-34: there is no commission setting here on purpose. The admin sets the platform rate (0% allowed) in
+# vendors.MarketplaceSettings and can give a store its own rate (Vendor.commission_rate).
 MEMBERSHIP_GRACE_DAYS = env('MEMBERSHIP_GRACE_DAYS')              # FR-19: days of benefits after a failed renewal
 RETURN_WINDOW_DAYS = env('RETURN_WINDOW_DAYS')                    # FR-32/FR-35: days after delivery for returns
+NEW_SELLER_LISTING_LIMIT = env('NEW_SELLER_LISTING_LIMIT')        # FR-6: active listings allowed for a new seller...
+NEW_SELLER_ORDERS_TO_UNLOCK = env('NEW_SELLER_ORDERS_TO_UNLOCK')  # ...until this many vendor orders are completed
+EMAIL_VERIFY_DAYS = env('EMAIL_VERIFY_DAYS')                      # FR-1: the verification link works this long
 
-# Frontend (links in emails)
+# Frontend (links in emails) and CORS for the React app
 FRONTEND_URL = env('FRONTEND_URL').rstrip('/')
+CORS_ALLOWED_ORIGINS = [FRONTEND_URL]
+CORS_ALLOW_HEADERS = (
+    'accept', 'authorization', 'content-type', 'origin', 'user-agent', 'x-csrftoken', 'x-requested-with',
+    'x-cart-token',  # guest cart
+)
+CORS_EXPOSE_HEADERS = ['Content-Disposition']  # CSV export file name
+
+# Stripe (payments, Connect payouts, Billing). Empty keys -> the Stripe endpoints answer 503.
+STRIPE_SECRET_KEY = env('STRIPE_SECRET_KEY')
+STRIPE_WEBHOOK_SECRET = env('STRIPE_WEBHOOK_SECRET')
+STRIPE_CONNECT_WEBHOOK_SECRET = env('STRIPE_CONNECT_WEBHOOK_SECRET')
+
+# Google login (FR-4, optional). When set, Google tokens issued for other apps are refused.
+GOOGLE_CLIENT_ID = env('GOOGLE_CLIENT_ID')
 
 # Email (console backend in development: emails are printed in the terminal)
 EMAIL_BACKEND = env('EMAIL_BACKEND')
@@ -208,6 +235,7 @@ REST_FRAMEWORK = {
     # Used by views that set throttle_scope (e.g. the chatbot, FR-53)
     'DEFAULT_THROTTLE_RATES': {
         'chat': env('CHAT_RATE'),
+        'auth': env('AUTH_RATE'),  # register, login, password reset, guest order tracking
     },
 }
 

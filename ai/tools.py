@@ -48,18 +48,23 @@ def build_tools(user):
     discount = member_discount_percent(user)
     found_product_ids = []
 
-    def search_products(keywords: str, category: str, max_price: float) -> dict:
+    def search_products(keywords: str, category: str, max_price: float, condition: str) -> dict:
         """Search the shop's products that this customer is allowed to see.
 
         Args:
             keywords: Words describing the product, e.g. "cotton t-shirt". Use "" to search by category only.
             category: Category name, e.g. "Clothing". Use "" for any category.
             max_price: Highest price in taka. Use 0 for no limit.
+            condition: "new" for new items only, "used" for second-hand items only, or "" for both.
 
         Returns:
-            Up to 5 products with id, title, price, rating and store name.
+            Up to 5 products with id, title, price, condition (new or a used grade), rating and store name.
         """
         qs = Product.objects.visible_to(user).select_related("vendor").filter(_keyword_filter(keywords))
+        if condition == "new":
+            qs = qs.filter(condition=Product.Condition.NEW)
+        elif condition == "used":
+            qs = qs.filter(condition__in=Product.USED_CONDITIONS)
         cat_ids = _category_ids(category)
         if cat_ids is not None:
             qs = qs.filter(category_id__in=cat_ids)
@@ -81,6 +86,7 @@ def build_tools(user):
                     "id": p.pk,
                     "title": p.title,
                     "price": _money(p.unit_price(member, discount)),
+                    "condition": p.get_condition_display(),
                     "rating": float(p.rating_avg),
                     "review_count": p.review_count,
                     "store": p.vendor.store_name,
@@ -117,17 +123,22 @@ def build_tools(user):
             ],
         }
 
-    def get_price_range(keywords: str, category: str) -> dict:
+    def get_price_range(keywords: str, category: str, condition: str) -> dict:
         """Get the price range of similar products in the shop, to help a seller choose a price.
 
         Args:
             keywords: Words describing the product, e.g. "cotton t-shirt".
             category: Category name. Use "" for any category.
+            condition: "new" or "used" to compare with the same kind of items (used ones sell for less), or "".
 
         Returns:
             Number of similar products and their lowest, typical (median) and highest price in taka.
         """
         qs = Product.objects.visible_to(user).filter(_keyword_filter(keywords))
+        if condition == "new":
+            qs = qs.filter(condition=Product.Condition.NEW)
+        elif condition == "used":
+            qs = qs.filter(condition__in=Product.USED_CONDITIONS)
         cat_ids = _category_ids(category)
         if cat_ids is not None:
             qs = qs.filter(category_id__in=cat_ids)

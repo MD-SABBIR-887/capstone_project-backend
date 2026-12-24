@@ -1,5 +1,9 @@
 #!/usr/bin/env python
-"""Django's command-line utility for administrative tasks."""
+"""Django's command-line utility for administrative tasks.
+
+Run it from the backend/ folder, with the virtual environment active:
+    python manage.py runserver
+"""
 import os
 import sys
 

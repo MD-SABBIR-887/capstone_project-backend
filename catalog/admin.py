@@ -25,8 +25,8 @@ class ProductImageInline(admin.TabularInline):
 
 @admin.register(Product)
 class ProductAdmin(admin.ModelAdmin):
-    list_display = ["title", "vendor", "category", "price", "member_price", "stock", "status", "visibility", "created_at"]
-    list_filter = ["status", "visibility", "category", "vendor__status"]
+    list_display = ["title", "vendor", "category", "condition", "price", "member_price", "stock", "status", "visibility", "created_at"]
+    list_filter = ["status", "condition", "visibility", "category", "vendor__status"]
     search_fields = ["title", "sku", "vendor__store_name"]
     readonly_fields = ["slug", "published_at", "rating_avg", "review_count", "sold_count", "created_at", "updated_at"]
     autocomplete_fields = ["vendor", "category"]

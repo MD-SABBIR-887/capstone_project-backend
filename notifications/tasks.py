@@ -11,6 +11,37 @@ RETRY = dict(autoretry_for=(Exception,), retry_backoff=True, retry_backoff_max=6
 
 
 @shared_task(**RETRY)
+def send_verification_email(user_id):
+    from django.conf import settings
+
+    from accounts.tokens import make_email_key
+    from accounts.models import User
+
+    user = User.objects.get(pk=user_id)
+    if user.email_verified:
+        return 0
+    context = {"user": user, "key": make_email_key(user), "days": settings.EMAIL_VERIFY_DAYS}
+    return send_email(user.email, "verify_email", context)
+
+
+@shared_task(**RETRY)
+def send_password_reset(user_id):
+    from django.contrib.auth.tokens import default_token_generator
+    from django.utils.encoding import force_bytes
+    from django.utils.http import urlsafe_base64_encode
+
+    from accounts.models import User
+
+    user = User.objects.get(pk=user_id)
+    context = {
+        "user": user,
+        "uid": urlsafe_base64_encode(force_bytes(user.pk)),
+        "token": default_token_generator.make_token(user),
+    }
+    return send_email(user.email, "password_reset", context)
+
+
+@shared_task(**RETRY)
 def send_order_confirmation(order_id):
     from orders.models import Order
 
